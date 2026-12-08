@@ -1,0 +1,371 @@
+{
+ "ep": 5,
+ "title": "BALAS DENDAM LEGAL",
+ "topic": "",
+ "shots": [
+  {
+   "key": "pagi_serah_ter",
+   "text": "Besok paginya, Pak Agus udah nenteng kunci sambil senyum lebar. Tapi kali ini, gue nggak sendirian.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KUNCI SIAP DIAMBIL",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Sini kuncinya, mau jalan!",
+     "at": 7.0
+    }
+   ],
+   "badge": "Mobil Pertama · Part 5"
+  },
+  {
+   "key": "pak_rt_datang",
+   "text": "Gue sengaja undang Pak RT sama warga komplek buat upacara resmi serah terima pinjaman mobil.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "teras",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_rt",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "bicara",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SAKSI SATU KOMPLEK",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Biar berkah disaksikan RT, Pak.",
+     "at": 1.0
+    },
+    {
+     "who": "orang",
+     "text": "Harus tertib administrasi ya!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "tagihan_derek",
+   "text": "Di depan semua orang, gue tunjukin nota derek tiga ratus lima puluh ribu rupiah yang belum lunas.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "uang",
+     "at": 7.0
+    },
+    {
+     "type": "keringat",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "keluarga_agus",
+    "count": 2,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "menunjuk",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "NOTA TIGA RATUS RIBU",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Totalnya 350 ribu, Pak Agus.",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "disoraki_warga",
+   "text": "Muka Pak Agus langsung pucat pas Bu Tini diteriakin Mpok Atun dari barisan belakang.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tawa"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 4.0,
+     "text": ""
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "mpok_atun",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KAPOK DISORAKI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Ganti dulu bensin orang, Agus!",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "pasang_gembok",
+   "text": "Gue pasang rantai gembok di carport, lengkap sama stiker resmi dari Pak RT.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "carport",
+   "motion": "drop",
+   "label": "",
+   "mood": "harapan",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "tepuk_tangan",
+    "where": null
+   },
+   "dimas": {
+    "action": "selebrasi",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "CARPORT RESMI AMAN",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Gini dong dari kemarin!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "ngibrit_kabur",
+   "text": "Pak Agus langsung ngibrit dorong motor bututnya balik, tanpa berani noleh sedikit pun.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "whoosh"
+   ],
+   "events": [
+    {
+     "type": "malu",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "kabur",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PAK AGUS MENTAL",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Nggak jadi pinjem deh!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "penutup_tenang",
+   "text": "Akhirnya mobil pertama gue bisa tidur nyenyak di carport sendiri. Tapi bau durennya masih ketinggalan.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "mobil",
+   "motion": "pull",
+   "label": "",
+   "mood": "hangat",
+   "sfx": [
+    "burung"
+   ],
+   "events": [
+    {
+     "type": "kilau",
+     "at": 8.0
+    },
+    {
+     "type": "tepuk",
+     "at": 15
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "tidur",
+    "where": null
+   },
+   "dimas": {
+    "action": "syukur",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KEMENANGAN TELAK",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Aman juga akhirnya...",
+     "at": 2.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Kena batunya juga Pak Agus di depan warga komplek! #tetanggakokgitusih #tetangga #animasi #relatekomplek",
+  "instagram": "Balas dendam terbaik adalah secara legal dan disaksikan Pak RT. Coba tebak aroma duren di jok mobil bakal hilang berapa hari? Tulis di komentar! #tetanggakokgitusih #dramatetangga #komedianimasi",
+  "youtube_title": "Pak Agus Kena Skakmat di Depan Pak RT! #shorts",
+  "youtube_description": "Akhirnya Budi membalas ulah tetangga sebelah dengan cara paling tertib dan bikin kapok. Simak akhir pertarungan mobil pertama! #tetanggakokgitusih #animasishorts #tetangga"
+ },
+ "thumbnail": {
+  "shot": "tagihan_derek",
+  "title": "SKAKMAT|DI DEPAN|WARGA!",
+  "hl": 1,
+  "sub": "Part 5 (tamat)"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Mobil Pertama",
+  "lawan": "Pak Agus",
+  "selesai": true,
+  "cliff": "",
+  "part": 5,
+  "total": 5
+ },
+ "note": "Budi membalas Pak Agus di depan Pak RT dan warga komplek sampai kapok",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "TAMAT!",
+  "cta": "ARC BERIKUTNYA? KOMEN!"
+ }
+}

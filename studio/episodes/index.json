@@ -31,6 +31,14 @@
    "arc": "Mobil Pertama",
    "part": 4,
    "updated": "2026-12-08 19:35:03"
+  },
+  "5": {
+   "status": "siap_video",
+   "voice_mode": "tts",
+   "title": "BALAS DENDAM LEGAL",
+   "arc": "Mobil Pertama",
+   "part": 5,
+   "updated": "2026-12-08 13:22:23"
   }
  }
 }
