@@ -1,0 +1,29 @@
+{
+ "barang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam",
+   "sejak": 0
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam",
+   "sejak": 0
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam",
+   "sejak": 0
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam",
+   "sejak": 0
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam",
+   "sejak": 2
+  }
+ ]
+}

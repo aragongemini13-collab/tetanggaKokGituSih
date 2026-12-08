@@ -13,11 +13,12 @@ from common import cfg, log, ep_path, set_status, load_index, gh_output, gh, gh_
 from validate import clean_episode, words
 
 AUDIO_RE = re.compile(r'\.(wav|mp3|m4a|ogg|flac|aac)$', re.I)
-SUARA = (os.environ.get('IN_SUARA') or cfg('voice_mode', 'upload_mp3')).strip().lower()
+SUARA = (os.environ.get('IN_SUARA') or os.environ.get('SUARA_JADWAL') or cfg('jadwal_suara', 'tts')).strip().lower()
 WANT = (os.environ.get('IN_EP') or '').strip()
 IDE = re.sub(r'\s+', ' ', os.environ.get('IN_IDE') or '').strip()[:300]
 ARAHAN = re.sub(r'\s+', ' ', os.environ.get('IN_ARAHAN') or '').strip()[:300]
 ARC_BARU = (os.environ.get('IN_ARC_BARU') or '').strip().lower() in ('ya', 'yes', 'true', '1')
+IN_FORMAT = (os.environ.get('IN_FORMAT') or '').strip().lower()
 akun = re.sub(r'[^\w.]', '', (os.environ.get('IN_AKUN') or '').strip().lstrip('@'))[:30]
 komen = re.sub(r'\s+', ' ', os.environ.get('IN_KOMENTAR') or '').strip()[:300]
 COMMENT = {'akun': akun or 'netizen', 'text': komen} if komen else None
@@ -81,8 +82,11 @@ for k in nums:
     if kk.get('judul') and kk.get('part') == 1: arsip.append(f"{kk['judul']} (lawan: {kk.get('lawan') or '-'}) - {e.get('note') or e.get('title')}")
 log(f"Part #{n}: arc {K['mode']} part {K['part']}" + (f" ({K.get('judul')})" if K.get('judul') else '') + (f" | ide: {IDE}" if IDE else ''))
 
-import gemini
+import gemini, rencana
 from prompts import compose_tetangga
+MOM = rencana.moments(); LED = rencana.ledger(); FMT = rencana.pick_format(n, K['mode'], IN_FORMAT)
+EXTRA = ''.join([rencana.moment_block(MOM), f'== SUBPLOT JANGKA PANJANG (bumbu kecil, jangan jadi inti) ==\n- {rencana.subplot(n)}\n', rencana.ledger_block(LED), (f'== {rencana.FORMATS[FMT]} ==\n' if FMT else '')])
+log('Variasi:', 'momen=' + (','.join(m for m, _ in MOM) or '-'), f"format={FMT or 'biasa'}")
 
 def to_engine(raw):
     """Gemini writes 'budi' for the protagonist; the engine field is 'dimas'."""
@@ -94,7 +98,7 @@ def to_engine(raw):
 
 ep, problems, fb, raw = None, [], '', {}
 for attempt in range(3):
-    txt, _ = gemini.generate(compose_tetangga(n, K, arsip, ARAHAN, COMMENT, fb), json_mode=True, temperature=0.95)
+    txt, _ = gemini.generate(compose_tetangga(n, K, arsip, ARAHAN, COMMENT, fb, extra=EXTRA), json_mode=True, temperature=0.95)
     try: raw = to_engine(gemini.parse_json(txt)); ep, problems = clean_episode(raw, n)
     except Exception as e: fb = f'JSON/struktur salah: {e}'; log(fb); continue
     if not problems: break
@@ -113,6 +117,9 @@ ep['brand'] = BRAND
 ep['shots'][0]['badge'] = f"{k['judul']} · Part {k['part']}"
 ep['thumbnail']['sub'] = f"Part {k['part']}" + (' (tamat)' if k['selesai'] else '')
 ep['outro'] = {'main': f"PART {k['part'] + 1} BESOK:", 'cta': 'TEBAK DI KOMENTAR!'} if not k['selesai'] else {'main': 'TAMAT!', 'cta': 'ARC BERIKUTNYA? KOMEN!'}
+ep['utang'] = rencana.ledger_apply(LED, raw.get('utang'), n); rencana.ledger_save(LED)
+if FMT: ep['format'] = FMT
+if not any(sh.get('papan_utang') for sh in ep['shots']): ep.pop('utang', None)
 if COMMENT: ep['comment'] = COMMENT
 else: ep.pop('comment', None)
 

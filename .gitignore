@@ -5,3 +5,4 @@ studio/work/
 studio/out/
 __pycache__/
 *.pyc
+node_modules

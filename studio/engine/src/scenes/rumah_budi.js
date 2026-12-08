@@ -1,6 +1,6 @@
 // "Tetangga Kok Gitu Sih?!" home set: Budi's house (left) and Pak Agus's house (right), side by side in a simple
 // housing complex. Carport, low iron fence, dividing wall, Pak Agus's laundry line, complex road, power pole.
-// params.carport: mobil | motor_agus | kosong (what stands in Budi's carport); params.mobil: car colour.
+// params.carport: mobil | motor_agus | kosong (what stands in Budi's carport); params.mobil: car colour; params.sopir: who drives (kosong, pak_agus, budi, rani).
 // events: mobil_pergi (car drives off to the right), mobil_datang (car rolls in), gedor (Budi's gate shakes),
 //         mata_merah (two red eyes glow in Pak Agus's window), lampu (porch lights on), kilau (car sparkles)
 import * as THREE from 'three';
@@ -8,6 +8,7 @@ import {box, cyl, sign, paintTex, toon, ground, rng} from '../kit.js';
 import * as P from '../props.js';
 import {skyLight, clouds, nightSky} from './common.js';
 import {atmos, lightWeather, cat, jemuran, kabel} from './atmos.js';
+import {carWithDriver} from './mobil.js';
 
 const CAR = {putih: '#f2f0e6', merah: '#c8463a', biru: '#2f6db3', silver: '#b9bec4', hitam: '#2b2b2e'};
 
@@ -64,7 +65,7 @@ export function build(ctx) {
 
   // Budi's car (the star) and Pak Agus's old scooter
   const carport = params.carport || 'mobil';
-  const car = P.car(CAR[params.mobil] || CAR.putih, {seed: 5130, lights: night}); car.scale.setScalar(0.92);
+  const M = carWithDriver(ctx, params.mobil || 'putih', params.sopir || 'kosong', {lights: night, seed: 5130}); const car = M.car; car.scale.setScalar(0.92);
   const CAR0 = new THREE.Vector3(ox - 6.1, 0.05, -0.6); car.position.copy(CAR0); car.rotation.y = -Math.PI / 2; G.add(car);
   const spark = []; for (let i = 0; i < 6; i++) { const s = new THREE.Mesh(new THREE.OctahedronGeometry(0.12, 0), new THREE.MeshBasicMaterial({color: '#fff6c0', toneMapped: false})); s.visible = false; G.add(s); spark.push(s); }
   const scoot = P.scooter('#8a6b4a', {plate: 'B 6969 AG'});
@@ -90,7 +91,7 @@ export function build(ctx) {
   const AT = atmos(G, ox, params.weather || 'cerah', {w: 40, d: 30, cz: 2, floodY: 0.2, floodW: 120, floodD: 14, since});
 
   const update = (t) => {
-    AT.update(t); jm.userData.update && jm.userData.update(t);
+    AT.update(t); M.update(t); jm.userData.update && jm.userData.update(t);
     kucing.userData.tail.rotation.z = 0.6 + Math.sin(t * 3) * 0.3;
     // car: leaves (forward to the road, then right) or arrives (reverse of that)
     const go = since('mobil_pergi', t), come = since('mobil_datang', t);

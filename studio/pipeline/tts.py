@@ -7,10 +7,20 @@ def script_text(ep):
     # one paragraph per shot -> natural pause between shots
     return '\n\n'.join(s['text'] for s in ep['shots'])
 
-def edge(text, out_mp3, voice=None):
+def edge(text, out_mp3, voice=None, rate=None, pitch=None):
     voice = voice or os.environ.get('TTS_VOICE') or cfg('edge_voice', 'id-ID-ArdiNeural')
-    run(['edge-tts', '--voice', voice, f"--rate={cfg('edge_rate', '+0%')}", '--text', text, '--write-media', out_mp3])
+    cmd = ['edge-tts', '--voice', voice, f"--rate={rate or cfg('edge_rate', '+0%')}"]
+    if pitch: cmd.append(f'--pitch={pitch}')
+    run(cmd + ['--text', text, '--write-media', out_mp3])
     return out_mp3
+
+def voice_for(who):
+    """per-character Edge voice from channel.json 'voices' (budi = narrator); 'perempuan' -> rani"""
+    V = cfg('voices', {}) or {}
+    who = {'perempuan': 'rani'}.get(who, who) or 'budi'
+    v = V.get(who) or V.get('budi') or {}
+    if who == 'budi' and os.environ.get('TTS_VOICE'): v = {**v, 'voice': os.environ['TTS_VOICE']}
+    return v.get('voice') or cfg('edge_voice', 'id-ID-ArdiNeural'), v.get('rate'), v.get('pitch')
 
 def gemini(text, out_wav):
     key = os.environ['GEMINI_API_KEY']
@@ -42,11 +52,11 @@ def elevenlabs(text, out_mp3):
     open(out_mp3, 'wb').write(r.content); return out_mp3
 
 def edge_two_voices(ep, out_dir):
-    """edge-tts per shot: narrator voice, female voice for shots marked suara=perempuan; joined with short gaps"""
-    male = os.environ.get('TTS_VOICE') or cfg('edge_voice', 'id-ID-ArdiNeural'); female = os.environ.get('TTS_VOICE_FEMALE') or cfg('edge_voice_female', 'id-ID-GadisNeural')
+    """edge-tts per shot: Budi's voice for narration, the character's own voice for shots marked suara=<tokoh>;
+    joined with short gaps so prepare_voice/align still find one pause per shot"""
     parts = []
     for i, s in enumerate(ep['shots']):
-        f = os.path.join(out_dir, f'seg{i:02d}.mp3'); edge(s['text'], f, female if s.get('suara') == 'perempuan' else male)
+        f = os.path.join(out_dir, f'seg{i:02d}.mp3'); v, r, p = voice_for(s.get('suara')); edge(s['text'], f, v, r, p)
         w = f[:-4] + '.wav'; run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f, '-ar', '48000', '-ac', '1', w]); parts.append(w)
     gap = os.path.join(out_dir, 'gap.wav'); run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', '0.45', gap])
     lst = os.path.join(out_dir, 'list.txt'); open(lst, 'w').write(''.join(f"file '{os.path.basename(p)}'\nfile 'gap.wav'\n" for p in parts))
@@ -56,13 +66,13 @@ def edge_two_voices(ep, out_dir):
 def synth(ep, out_dir, provider=None):
     provider = provider or os.environ.get('TTS_PROVIDER') or cfg('tts_provider', 'edge')
     text = script_text(ep); os.makedirs(out_dir, exist_ok=True)
-    if provider == 'edge' and any(s.get('suara') == 'perempuan' for s in ep['shots']):
+    if provider == 'edge':   # always per shot: Budi's tuned voice + the other characters' voices
         try: return edge_two_voices(ep, out_dir)
         except (SystemExit, Exception) as e: log('TTS dua suara gagal, pakai satu suara:', e)
     order = [provider] + [p for p in ('edge', 'gemini') if p != provider]
     for p in order:
         try:
-            if p == 'edge': return edge(text, os.path.join(out_dir, 'tts.mp3'))
+            if p == 'edge': v, r, pt = voice_for('budi'); return edge(text, os.path.join(out_dir, 'tts.mp3'), v, r, pt)
             if p == 'gemini': return gemini(text, os.path.join(out_dir, 'tts.wav'))
             if p == 'elevenlabs': return elevenlabs(text, os.path.join(out_dir, 'tts.mp3'))
         except SystemExit as e: log(f'TTS {p} gagal: {e}; coba berikutnya')

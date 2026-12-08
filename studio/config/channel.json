@@ -20,5 +20,28 @@
   "parts_per_arc": 4,
   "wpm": 160,
   "render_chunks": 6,
-  "first_episode": 1
+  "first_episode": 1,
+  "voices": {
+    "budi": {
+      "voice": "id-ID-ArdiNeural",
+      "rate": "+10%",
+      "pitch": "+0Hz"
+    },
+    "pak_agus": {
+      "voice": "id-ID-ArdiNeural",
+      "rate": "-6%",
+      "pitch": "-16Hz"
+    },
+    "bu_tini": {
+      "voice": "id-ID-GadisNeural",
+      "rate": "+14%",
+      "pitch": "+8Hz"
+    },
+    "rani": {
+      "voice": "id-ID-GadisNeural",
+      "rate": "+6%",
+      "pitch": "-3Hz"
+    }
+  },
+  "jadwal_suara": "tts"
 }

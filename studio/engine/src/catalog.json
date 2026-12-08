@@ -1138,7 +1138,7 @@
    "people": true
   },
   "rumah_budi": {
-   "desc": "Depan rumah Budi dan rumah Pak Agus yang berdempetan di komplek perumahan sederhana: dua rumah satu lantai, carport, pagar besi rendah, tembok pembatas, jemuran Pak Agus, jalan komplek di depan, tiang listrik. params.carport = isi carport Budi (mobil = mobil baru Budi, motor_agus = motor butut Pak Agus nyerobot, kosong). Mobil Budi berwarna params.mobil. Event mobil_pergi = mobil Budi melaju pergi ke kanan; mobil_datang = mobil masuk; gedor = pagar Budi bergetar digedor; mata_merah = dua mata merah menyala di jendela Pak Agus (malam); lampu = lampu teras menyala; kilau = mobil berkilau.",
+   "desc": "Depan rumah Budi dan rumah Pak Agus yang berdempetan di komplek perumahan sederhana: dua rumah satu lantai, carport, pagar besi rendah, tembok pembatas, jemuran Pak Agus, jalan komplek di depan, tiang listrik. params.carport = isi carport Budi (mobil = mobil baru Budi, motor_agus = motor butut Pak Agus nyerobot, kosong). Mobil Budi berwarna params.mobil; params.sopir = siapa yang terlihat di kursi sopir (kosong saat parkir, pak_agus saat dia bawa pergi mobil). Event mobil_pergi = mobil Budi melaju pergi ke kanan; mobil_datang = mobil masuk; gedor = pagar Budi bergetar digedor; mata_merah = dua mata merah menyala di jendela Pak Agus (malam); lampu = lampu teras menyala; kilau = mobil berkilau.",
    "params": {
     "time": [
      "pagi",
@@ -1165,6 +1165,12 @@
      "biru",
      "silver",
      "hitam"
+    ],
+    "sopir": [
+     "kosong",
+     "pak_agus",
+     "budi",
+     "rani"
     ]
    },
    "focus": [
@@ -1183,6 +1189,114 @@
     "mata_merah",
     "lampu",
     "kilau"
+   ],
+   "people": true
+  },
+  "dalam_rumah": {
+   "desc": "Dalam rumah Budi: ruang tamu (sofa biru, meja teh, TV, foto nikah Budi & Rani, kalender cicilan params.board, jam dinding, gantungan kunci mobil), meja makan, jendela samping yang menghadap tembok & jendela rumah Pak Agus, pintu depan. Event: ketuk_pintu (pintu bergetar diketuk/digedor), lampu_mati, mata_merah (mata merah di jendela Pak Agus, malam), tv (TV menyala), kunci (kunci mobil berayun di gantungan).",
+   "params": {
+    "time": [
+     "malam",
+     "siang",
+     "pagi",
+     "sore"
+    ],
+    "board": "tulisan kalender <= 20 huruf"
+   },
+   "focus": [
+    "orang",
+    "sofa",
+    "tv",
+    "jendela",
+    "meja_makan",
+    "pintu",
+    "kunci",
+    "luas"
+   ],
+   "events": [
+    "ketuk_pintu",
+    "lampu_mati",
+    "mata_merah",
+    "tv",
+    "kunci"
+   ],
+   "people": true
+  },
+  "gerbang_tol": {
+   "desc": "Gerbang tol: loket di bawah kanopi biru GERBANG TOL params.nama, palang, antrean mobil di belakang, bus. Mobil Budi (params.mobil) berhenti di palang dengan params.sopir di kursi sopir (terlihat lewat kaca). Event: mogok (mobil mati, asap, bergetar), palang_buka, klakson (antrean kedip lampu), jalan (mobil melaju lewat palang), derek (mobil derek datang).",
+   "params": {
+    "time": [
+     "malam",
+     "siang",
+     "sore",
+     "pagi"
+    ],
+    "weather": [
+     "cerah",
+     "mendung",
+     "gerimis",
+     "hujan"
+    ],
+    "mobil": [
+     "putih",
+     "merah",
+     "biru",
+     "silver",
+     "hitam"
+    ],
+    "sopir": [
+     "pak_agus",
+     "budi",
+     "rani",
+     "kosong"
+    ],
+    "nama": "nama gerbang <= 14 huruf"
+   },
+   "focus": [
+    "mobil",
+    "palang",
+    "antrean",
+    "loket",
+    "luas"
+   ],
+   "events": [
+    "mogok",
+    "palang_buka",
+    "klakson",
+    "jalan",
+    "derek"
+   ],
+   "people": true
+  },
+  "pos_ronda": {
+   "desc": "Pos ronda RT 05 di komplek: gardu kayu dengan bangku, kentongan, bohlam, papan catur; papan pengumuman (params.board), meja panjang + kursi plastik untuk rapat warga, gerobak kopi, lampu jalan. Untuk rapat RT, ronda malam, gosip warga, mengadu ke Pak RT. Event: kentongan, lampu, pengumuman (kertas pengumuman berkibar).",
+   "params": {
+    "time": [
+     "malam",
+     "sore",
+     "siang",
+     "pagi"
+    ],
+    "weather": [
+     "cerah",
+     "mendung",
+     "gerimis",
+     "hujan",
+     "berangin"
+    ],
+    "board": "teks pengumuman <= 24 huruf"
+   },
+   "focus": [
+    "orang",
+    "pos",
+    "papan",
+    "rapat",
+    "luas"
+   ],
+   "events": [
+    "kentongan",
+    "lampu",
+    "pengumuman"
    ],
    "people": true
   }

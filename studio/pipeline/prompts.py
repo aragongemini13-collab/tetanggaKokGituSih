@@ -4,7 +4,7 @@ import json
 from common import CATALOG, cfg
 
 # adegan yang cocok untuk dunia komplek perumahan (adegan lain tetap ada di mesin, tapi tidak ditawarkan)
-SCENES_OK = ['rumah_budi', 'ruang', 'gang', 'warung', 'jalan_jakarta', 'perumahan', 'pasar', 'kantor_pelayanan', 'mal', 'kota_modern', 'stasiun_krl']
+SCENES_OK = ['rumah_budi', 'dalam_rumah', 'pos_ronda', 'gerbang_tol', 'ruang', 'gang', 'warung', 'jalan_jakarta', 'perumahan', 'pasar', 'kantor_pelayanan', 'mal', 'kota_modern', 'stasiun_krl']
 CAST = ['pak_agus', 'bu_tini', 'keluarga_agus', 'rani', 'pak_rt', 'mpok_atun', 'satpam', 'ibu_ibu', 'bapak_bapak', 'warga', 'anak_muda', 'pedagang_sayur', 'kurir', 'polisi', 'dishub', 'parkir', 'kasir', 'pedagang', 'pelanggan', 'kakek', 'nenek', 'emak', 'ojol']
 
 BIBLE = """Kamu adalah penulis naskah dan sutradara serial animasi komedi vertikal "Tetangga Kok Gitu Sih?!" (TikTok/Reels/Shorts, ±45 detik per part).
@@ -20,7 +20,7 @@ TOKOH TETAP (sifat & tampilan konsisten; people.type di kurung):
 - Rani (rani): istri Budi, hijab hijau tua. Realistis, sering kesal lihat Budi terlalu baik ke Pak Agus. Sering jadi suara akal sehat.
 - Figuran komplek boleh: Pak RT (pak_rt), Mpok Atun (mpok_atun, biang gosip), satpam komplek, tukang sayur (pedagang_sayur), kurir, ibu-ibu & bapak-bapak komplek.
 
-DUNIA: komplek perumahan sederhana di pinggir Jakarta. Lokasi utama: depan rumah Budi & Pak Agus (scene rumah_budi), dalam rumah (scene ruang variant rumah), gang komplek, warung, jalan raya, pos satpam/gerbang komplek (perumahan), pasar, kantor kelurahan.
+DUNIA: komplek perumahan sederhana di pinggir Jakarta. Lokasi utama: depan rumah Budi & Pak Agus (scene rumah_budi), dalam rumah Budi (scene dalam_rumah), pos ronda/rapat RT (scene pos_ronda), gerbang tol (scene gerbang_tol), gang komplek, warung, jalan raya, pos satpam/gerbang komplek (perumahan), pasar, kantor kelurahan.
 RESEP KONFLIK: Pak Agus meminjam/menyerobot/numpang sesuatu milik Budi (mobil, carport, WiFi, listrik, tangga, parkiran, halaman, pagar, tenda hajatan, dll), lalu membalikkan keadaan seolah Budi yang salah. Eskalasi tiap part. Budi akhirnya membalas dengan cara cerdik, lucu, LEGAL dan tanpa kekerasan (balas dendam yang bikin puas, bukan mencelakakan).
 
 GAYA KOMEDI: dialog sehari-hari yang natural, ceplas-ceplos, relatable kehidupan komplek Indonesia. Tempo cepat: konflik langsung masuk di 5 detik pertama. Komedi dari ekspektasi vs kenyataan, pengulangan tiga kali, kontras batin Budi vs senyum di luar, reaksi Rani.
@@ -56,7 +56,7 @@ Cliffhanger part kemarin: {k.get('cliff') or '-'}
 - {'PENUTUP: Budi membalas dengan cara cerdik dan legal, Pak Agus kena batunya, twist terakhir yang lucu (selesai true, cliff kosong). Boleh ditutup dengan godaan arc berikutnya dalam satu kalimat.' if tutup else ('Naikkan konflik: Pak Agus makin ngelunjak, Budi makin terdesak, Rani makin kesal. Akhiri dengan cliffhanger baru (selesai false).' if k['part'] < total - 1 else 'Puncak sebelum penutup: Budi akhirnya punya rencana balas dendam (senyum licik), tapi rencananya belum terlihat. Akhiri cliffhanger (selesai false).')}"""
 
 
-def compose_tetangga(n, konflik, arsip, arahan='', comment=None, feedback='', fixed_texts=None):
+def compose_tetangga(n, konflik, arsip, arahan='', comment=None, feedback='', fixed_texts=None, extra=''):
     cat = CATALOG
     example = {
         "title": "PINJEM BENTAR DOANG", "note": "Pak Agus pinjem mobil sejam, ternyata dibawa ke Puncak",
@@ -65,7 +65,8 @@ def compose_tetangga(n, konflik, arsip, arahan='', comment=None, feedback='', fi
             {"key": "gaslight", "headline": "NAMANYA JUGA TETANGGA", "kenalan": {"nama": "PAK AGUS", "peran": "tetangga muka tembok"}, "text": "Katanya cuma ke pasar, sejam doang. Terus keluar jurus andalannya.", "scene": "rumah_budi", "params": {"time": "pagi", "weather": "cerah", "carport": "mobil", "mobil": "putih"}, "focus": "pagar", "motion": "orbit", "budi": {"action": "garuk_kepala", "baju": "santai"}, "people": {"type": "pak_agus", "count": 1, "action": "menunjuk"}, "events": [{"type": "keringat", "at": 3}], "bubbles": [{"who": "orang", "text": "Namanya juga tetangga, Bud!", "at": 8}, {"who": "dimas", "text": "...iya, Pak", "at": 10}], "signs": [], "mood": "canggung", "sfx": []}],
         "captions": {"tiktok": "Pinjem sejam katanya... #tetanggakokgitusih #tetangga #relate", "instagram": "...", "youtube_title": "Tetangga Pinjem Mobil Sejam #shorts", "youtube_description": "..."},
         "thumbnail": {"shot": "hook", "title": "PINJEM|BENTAR|DOANG", "hl": 3, "sub": "Part 1"},
-        "konflik": {"judul": "Mobil Pinjaman", "lawan": "Pak Agus", "selesai": False, "cliff": "Sejam versi Pak Agus berapa lama?"}}
+        "konflik": {"judul": "Mobil Pinjaman", "lawan": "Pak Agus", "selesai": False, "cliff": "Sejam versi Pak Agus berapa lama?"},
+        "utang": {"pinjam": ["Mobil"], "kembali": []}}
     arsip_txt = '\n'.join('  - ' + a for a in arsip) or '  - (belum ada)'
     cm = ''
     if comment:
@@ -84,7 +85,7 @@ Komentar tampil di layar di shot 1. Di shot 1 Budi menyebut nama akunnya (tanpa 
 {arsip_txt}
 
 {konflik_block(konflik)}
-{cm}{ar}{fixed}{fb}
+{extra}{cm}{ar}{fixed}{fb}
 == STRUKTUR PART (episode #{n}) ==
 - {cfg('shots_min', 6)}-{cfg('shots_max', 8)} shot, total {cfg('words_min', 85)}-{cfg('words_max', 115)} kata (±45 detik). Tiap shot 1-2 kalimat pendek, satu lokasi.
 - Shot 1 = HOOK 0-5 detik: langsung konflik/kejadian aneh, tanpa salam, tanpa "di part sebelumnya".
@@ -104,7 +105,8 @@ Penonton harus paham tanpa suara. Tiap shot: siapa melakukan apa (budi.action + 
 - jam (opsional) "21.30" untuk lompatan waktu; place (opsional) nama tempat singkat.
 - hp (opsional): {{"dari": "Pak Agus|Rani|Bu Tini|Grup Komplek|...", "mode": "chat", "pesan": "maks 9 kata", "balas": "balasan Budi maks 9 kata"}}; saat hp dipakai budi.action main_hp.
 - suasana (opsional): "tegang" atau "kilas_balik".
-- suara: "perempuan" HANYA bila seluruh text shot itu adalah ucapan langsung Rani atau Bu Tini.
+- suara (SUARA PER TOKOH, maks 2 shot per part): isi "pak_agus" / "bu_tini" / "rani" bila SELURUH text shot itu adalah ucapan langsung tokoh itu (tanpa tanda kutip, tanpa "katanya"), mis. text "Namanya juga tetangga, Bud! Masa gitu aja itung-itungan?" + suara "pak_agus". Shot lain kosong = suara Budi. Ucapan tokoh di shot itu jangan diulang di balon kata.
+- mobil dengan pengemudi: params.sopir di rumah_budi / gerbang_tol (siapa yang terlihat menyetir mobil Budi).
 
 == PUSTAKA ADEGAN 3D (pilih scene + params dari opsi) ==
 {catalog_text()}

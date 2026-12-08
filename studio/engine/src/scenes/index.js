@@ -26,4 +26,7 @@ import * as jalan_jakarta from './jalan_jakarta.js';
 import * as kos from './kos.js';
 import * as gang from './gang.js';
 import * as rumah_budi from './rumah_budi.js';
-export const SCENES = {peta, gunung, desa_pesisir, laut, kota_lama, kota_modern, ruang, langit, pesawat_dalam, bandara, hutan, gurun, salju, sawah, pelabuhan, papan, garis_waktu, angka, kantor_pelayanan, warung, jalan_jakarta, kos, gang, stasiun_krl, mal, pasar, perumahan, rumah_budi};
+import * as dalam_rumah from './dalam_rumah.js';
+import * as gerbang_tol from './gerbang_tol.js';
+import * as pos_ronda from './pos_ronda.js';
+export const SCENES = {peta, gunung, desa_pesisir, laut, kota_lama, kota_modern, ruang, langit, pesawat_dalam, bandara, hutan, gurun, salju, sawah, pelabuhan, papan, garis_waktu, angka, kantor_pelayanan, warung, jalan_jakarta, kos, gang, stasiun_krl, mal, pasar, perumahan, rumah_budi, dalam_rumah, gerbang_tol, pos_ronda};

@@ -67,7 +67,8 @@ def clean_episode(ep, n):
         for k2, n2 in (('headline', 30), ('place', 24)):
             if s.get(k2): c[k2] = str(s[k2]).strip()[:n2]
         if s.get('money') or s.get('moneyCard'): c['money'] = str(s.get('money') or s.get('moneyCard')).strip()[:16]
-        if s.get('suara') == 'perempuan': c['suara'] = 'perempuan'
+        if s.get('suara') in ('perempuan', 'pak_agus', 'bu_tini', 'rani'): c['suara'] = s['suara']
+        if s.get('papan_utang'): c['papan_utang'] = True
         o = s.get('order')
         if isinstance(o, dict) and (o.get('jemput') or o.get('tujuan')): c['order'] = {k3: (bool(o.get(k3)) if k3 == 'batal' else str(o.get(k3) or '')[:40]) for k3 in ('jemput', 'tujuan', 'ongkos', 'catatan', 'batal')}
         h = s.get('hp')

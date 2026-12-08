@@ -1,19 +1,22 @@
 name: Tetangga Kok Gitu Sih - Part Berikutnya
 # Serial bersambung POV Budi (±45 detik per part, arc 3-5 part dengan cliffhanger).
-# Run workflow -> Gemini menulis part berikutnya (otomatis lanjut dari part terakhir) -> suara -> render 3D -> Releases.
+# Jalan sendiri tiap hari (jadwal) atau lewat Run workflow -> Gemini menulis part berikutnya (otomatis lanjut dari part terakhir) -> suara -> render 3D -> Releases.
 #   suara = upload_mp3 : naskah + Issue berisi teks rekaman; upload MP3 ke studio/episodes/epNNN/ -> video otomatis
 #   suara = tts        : suara otomatis, video langsung jadi
+# Run terjadwal memakai variable repo SUARA_JADWAL (default tts = full otomatis; isi upload_mp3 kalau mau rekam sendiri).
 on:
+  schedule:   # otomatis tiap hari 17.47 WIB: render part yang menunggu, atau tulis + render part berikutnya
+    - cron: '47 10 * * *'
   push:   # MP3 rekaman diupload ke studio/episodes/epNNN/ -> video otomatis
     branches: [main]
     paths: ['studio/episodes/**/*.mp3', 'studio/episodes/**/*.MP3', 'studio/episodes/**/*.wav', 'studio/episodes/**/*.m4a']
   workflow_dispatch:
     inputs:
       suara:
-        description: 'Suara Budi: upload_mp3 = naskah dulu, kamu rekam & upload MP3 | tts = suara otomatis, langsung jadi video'
+        description: 'Suara: tts = suara otomatis (Budi + suara tiap tokoh), langsung jadi video | upload_mp3 = naskah dulu, kamu rekam & upload MP3'
         type: choice
-        options: [upload_mp3, tts]
-        default: upload_mp3
+        options: [tts, upload_mp3]
+        default: tts
       episode: {description: 'Nomor episode tertentu (kosong = otomatis: render yang sudah ada suaranya, atau tulis part berikutnya)', required: false, default: ''}
       arc_baru:
         description: 'Mulai arc/konflik baru walau arc sekarang belum tamat?'
@@ -22,6 +25,11 @@ on:
         default: tidak
       ide: {description: 'Ide konflik untuk arc baru (opsional), mis. "Pak Agus numpang colok listrik buat kulkas"', required: false, default: ''}
       arahan: {description: 'Arahan tambahan untuk part ini (opsional), mis. "Rani yang akhirnya ngomong ke Pak RT"', required: false, default: ''}
+      format:
+        description: 'Format part ini: otomatis (sesekali format spesial), biasa, grup_wa, dua_versi, freeze, malam'
+        type: choice
+        options: [otomatis, biasa, grup_wa, dua_versi, freeze, malam]
+        default: otomatis
       akun: {description: 'Akun penonton yang tebakannya dipakai (tanpa @, opsional)', required: false, default: ''}
       komentar: {description: 'Isi komentar/tebakan penonton (opsional, tampil di awal video)', required: false, default: ''}
       chunks: {description: 'Jumlah runner render paralel', required: false, default: '6'}
@@ -54,6 +62,8 @@ jobs:
         name: "Pilih pekerjaan: render part yang sudah ada suaranya / tulis part berikutnya"
         env:
           IN_SUARA: ${{ inputs.suara }}
+          SUARA_JADWAL: ${{ vars.SUARA_JADWAL }}
+          IN_FORMAT: ${{ inputs.format }}
           IN_EP: ${{ inputs.episode }}
           IN_ARC_BARU: ${{ inputs.arc_baru }}
           IN_IDE: ${{ inputs.ide }}

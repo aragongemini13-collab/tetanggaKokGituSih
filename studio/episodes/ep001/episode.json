@@ -141,7 +141,8 @@
     "time": "sore",
     "weather": "cerah",
     "carport": "motor_agus",
-    "mobil": "putih"
+    "mobil": "putih",
+    "sopir": "kosong"
    },
    "focus": "carport",
    "motion": "push",
@@ -190,7 +191,8 @@
     "time": "sore",
     "weather": "cerah",
     "carport": "motor_agus",
-    "mobil": "putih"
+    "mobil": "putih",
+    "sopir": "kosong"
    },
    "focus": "pagar",
    "motion": "orbit",
@@ -237,7 +239,8 @@
     "time": "sore",
     "weather": "cerah",
     "carport": "motor_agus",
-    "mobil": "putih"
+    "mobil": "putih",
+    "sopir": "kosong"
    },
    "focus": "pagar",
    "motion": "push",
@@ -284,7 +287,8 @@
     "time": "malam",
     "weather": "cerah",
     "carport": "mobil",
-    "mobil": "putih"
+    "mobil": "putih",
+    "sopir": "kosong"
    },
    "focus": "jendela",
    "motion": "push",

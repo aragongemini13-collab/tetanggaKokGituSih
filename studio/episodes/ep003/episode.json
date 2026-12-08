@@ -11,7 +11,8 @@
     "time": "malam",
     "weather": "cerah",
     "carport": "kosong",
-    "mobil": "putih"
+    "mobil": "putih",
+    "sopir": "kosong"
    },
    "focus": "carport",
    "motion": "push",
@@ -53,11 +54,10 @@
   {
    "key": "chat",
    "text": "Telepon gue nggak diangkat. Chat cuma dibaca, terus dibales kayak gini.",
-   "scene": "ruang",
+   "scene": "dalam_rumah",
    "params": {
-    "variant": "rumah",
     "time": "malam",
-    "board": "RUMAH KITA"
+    "board": "CICILAN MOBIL"
    },
    "focus": "orang",
    "motion": "push",
@@ -90,13 +90,12 @@
   {
    "key": "story",
    "text": "Terus muncul story. Dia makan jagung bakar di atas kap mobil gue. Captionnya: mobil baru.",
-   "scene": "ruang",
+   "scene": "dalam_rumah",
    "params": {
-    "variant": "rumah",
     "time": "malam",
-    "board": "RUMAH KITA"
+    "board": "CICILAN MOBIL"
    },
-   "focus": "orang",
+   "focus": "sofa",
    "motion": "push",
    "label": "",
    "mood": "tegang",
@@ -137,7 +136,8 @@
     "time": "siang",
     "weather": "cerah",
     "carport": "kosong",
-    "mobil": "putih"
+    "mobil": "putih",
+    "sopir": "kosong"
    },
    "focus": "pagar",
    "motion": "orbit",
@@ -175,11 +175,10 @@
   {
    "key": "rani",
    "text": "Rani udah siap lapor Pak RT. Gue malah nahan, takut dibilang ribut sama tetangga.",
-   "scene": "ruang",
+   "scene": "dalam_rumah",
    "params": {
-    "variant": "rumah",
     "time": "siang",
-    "board": "RUMAH KITA"
+    "board": "CICILAN MOBIL"
    },
    "focus": "orang",
    "motion": "push",
@@ -212,21 +211,21 @@
      "text": "Mas! Kita yang dirugiin!",
      "at": 6.0
     }
-   ]
+   ],
+   "papan_utang": true
   },
   {
    "key": "tol",
    "text": "Sementara itu di jalan tol, lampu bensin mobil gue udah kedip-kedip dari tadi.",
-   "scene": "jalan_jakarta",
+   "scene": "gerbang_tol",
    "params": {
     "time": "malam",
     "weather": "cerah",
-    "lingkungan": "kota",
-    "toko": "spbu",
-    "ikon": "flyover",
-    "macet": true
+    "mobil": "putih",
+    "sopir": "pak_agus",
+    "nama": "CIBUBUR"
    },
-   "focus": "jalan",
+   "focus": "mobil",
    "motion": "push",
    "label": "",
    "mood": "tegang",
@@ -236,7 +235,7 @@
    "events": [
     {
      "type": "klakson",
-     "at": 9.0
+     "at": 9
     }
    ],
    "signs": [
@@ -253,16 +252,15 @@
   {
    "key": "mogok",
    "text": "Mobil gue mati total di depan palang. Dan Pak Agus cuma nyebut satu nama... nama gue.",
-   "scene": "jalan_jakarta",
+   "scene": "gerbang_tol",
    "params": {
     "time": "malam",
     "weather": "cerah",
-    "lingkungan": "kota",
-    "toko": "spbu",
-    "ikon": "flyover",
-    "macet": true
+    "mobil": "putih",
+    "sopir": "pak_agus",
+    "nama": "CIBUBUR"
    },
-   "focus": "jalan",
+   "focus": "palang",
    "motion": "pull",
    "label": "",
    "mood": "misteri",
@@ -271,12 +269,16 @@
    ],
    "events": [
     {
-     "type": "guncang",
-     "at": 3.0
+     "type": "mogok",
+     "at": 3
+    },
+    {
+     "type": "klakson",
+     "at": 8
     },
     {
      "type": "kaget",
-     "at": 15.0
+     "at": 15
     }
    ],
    "signs": [],
@@ -322,5 +324,27 @@
  "outro": {
   "main": "PART 4 BESOK:",
   "cta": "TEBAK DI KOMENTAR!"
- }
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  }
+ ]
 }

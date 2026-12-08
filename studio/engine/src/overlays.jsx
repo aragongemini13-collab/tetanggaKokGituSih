@@ -183,6 +183,24 @@ const Outro = ({t}) => {
   );
 };
 
+// ---- running gag: Pak Agus's "debt board" of Budi's things he borrowed (EPISODE.utang), on a shot with papan_utang
+const PapanUtang = ({t, s, c}) => {
+  const L = Array.isArray(EPISODE.utang) ? EPISODE.utang.slice(-7) : [];
+  if (!c.papan_utang || !L.length) return null;
+  const k = pop(t, s.start + 0.25, 0.35), out = clamp((s.end - t) / 0.25);
+  return (
+    <div style={{position: 'absolute', right: '5%', top: '19%', width: '52%', opacity: Math.min(k, out), transform: `rotate(3deg) scale(${0.8 + 0.2 * k})`, transformOrigin: 'top right',
+      background: '#fbf3dc', border: `5px solid ${ink}`, borderRadius: 10, padding: '14px 18px 16px', boxShadow: `8px 8px 0 ${ink}`, color: ink}}>
+      <div style={{fontFamily: bold, fontSize: 27, lineHeight: 1.05, color: '#c43d32', borderBottom: `4px solid ${ink}`, paddingBottom: 8, marginBottom: 6}}>BARANG BUDI DI PAK AGUS</div>
+      {L.map((x, i) => { const done = x.status === 'kembali', nu = x.status === 'baru'; const ki = clamp((t - s.start - 0.45 - i * 0.18) / 0.2); return (
+        <div key={i} style={{display: 'flex', justifyContent: 'space-between', gap: 8, fontFamily: 'Arial, sans-serif', fontWeight: 800, fontSize: 27, marginTop: 6, opacity: ki, transform: `translateX(${(1 - ki) * 30}px)`}}>
+          <span style={{textDecoration: done ? 'line-through' : 'none', color: done ? '#7a7a7a' : ink}}>{i + 1}. {String(x.barang).slice(0, 18)}</span>
+          <span style={{color: done ? '#2f9e4f' : nu ? '#ffffff' : '#c43d32', background: nu ? '#c43d32' : 'transparent', borderRadius: 6, padding: nu ? '0 6px' : 0}}>{done ? 'BALIK' : nu ? 'BARU!' : 'BELUM'}</span>
+        </div>); })}
+    </div>
+  );
+};
+
 export const SerialOverlays = ({t}) => {
   const s = shotNow(t); const c = SHOTCFG[s.key] || {};
   return (
@@ -196,6 +214,7 @@ export const SerialOverlays = ({t}) => {
       <NameCard t={t} s={s} c={c} />
       <Clock t={t} s={s} c={c} />
       <Flashback t={t} s={s} c={c} />
+      <PapanUtang t={t} s={s} c={c} />
       <Outro t={t} />
     </>
   );
