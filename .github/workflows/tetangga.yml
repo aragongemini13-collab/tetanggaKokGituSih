@@ -1,0 +1,157 @@
+name: Tetangga Kok Gitu Sih - Part Berikutnya
+# Serial bersambung POV Budi (±45 detik per part, arc 3-5 part dengan cliffhanger).
+# Run workflow -> Gemini menulis part berikutnya (otomatis lanjut dari part terakhir) -> suara -> render 3D -> Releases.
+#   suara = upload_mp3 : naskah + Issue berisi teks rekaman; upload MP3 ke studio/episodes/epNNN/ -> video otomatis
+#   suara = tts        : suara otomatis, video langsung jadi
+on:
+  push:   # MP3 rekaman diupload ke studio/episodes/epNNN/ -> video otomatis
+    branches: [main]
+    paths: ['studio/episodes/**/*.mp3', 'studio/episodes/**/*.MP3', 'studio/episodes/**/*.wav', 'studio/episodes/**/*.m4a']
+  workflow_dispatch:
+    inputs:
+      suara:
+        description: 'Suara Budi: upload_mp3 = naskah dulu, kamu rekam & upload MP3 | tts = suara otomatis, langsung jadi video'
+        type: choice
+        options: [upload_mp3, tts]
+        default: upload_mp3
+      episode: {description: 'Nomor episode tertentu (kosong = otomatis: render yang sudah ada suaranya, atau tulis part berikutnya)', required: false, default: ''}
+      arc_baru:
+        description: 'Mulai arc/konflik baru walau arc sekarang belum tamat?'
+        type: choice
+        options: [tidak, ya]
+        default: tidak
+      ide: {description: 'Ide konflik untuk arc baru (opsional), mis. "Pak Agus numpang colok listrik buat kulkas"', required: false, default: ''}
+      arahan: {description: 'Arahan tambahan untuk part ini (opsional), mis. "Rani yang akhirnya ngomong ke Pak RT"', required: false, default: ''}
+      akun: {description: 'Akun penonton yang tebakannya dipakai (tanpa @, opsional)', required: false, default: ''}
+      komentar: {description: 'Isi komentar/tebakan penonton (opsional, tampil di awal video)', required: false, default: ''}
+      chunks: {description: 'Jumlah runner render paralel', required: false, default: '6'}
+permissions:
+  contents: write
+  issues: write
+concurrency: {group: tetangga, cancel-in-progress: false}
+env:
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  GH_TOKEN: ${{ github.token }}
+  GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+  TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
+  TTS_VOICE: ${{ vars.TTS_VOICE }}
+  ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+  ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+jobs:
+  naskah:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      ready: ${{ steps.h.outputs.ready }}
+      ep: ${{ steps.h.outputs.ep }}
+    defaults: {run: {working-directory: studio}}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: '3.12', cache: pip, cache-dependency-path: studio/requirements.txt}
+      - run: pip install -q requests google-auth
+      - id: h
+        name: "Pilih pekerjaan: render part yang sudah ada suaranya / tulis part berikutnya"
+        env:
+          IN_SUARA: ${{ inputs.suara }}
+          IN_EP: ${{ inputs.episode }}
+          IN_ARC_BARU: ${{ inputs.arc_baru }}
+          IN_IDE: ${{ inputs.ide }}
+          IN_ARAHAN: ${{ inputs.arahan }}
+          IN_AKUN: ${{ inputs.akun }}
+          IN_KOMENTAR: ${{ inputs.komentar }}
+        run: python3 pipeline/tetangga.py
+      - name: Simpan naskah ke repo
+        run: 'bash pipeline/commit.sh "tetangga: episode ${{ steps.h.outputs.ep }} (naskah/status)"'
+
+  prepare:
+    needs: naskah
+    if: needs.naskah.outputs.ready == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      ready: ${{ steps.p.outputs.ready }}
+      ep: ${{ steps.p.outputs.ep }}
+      dir: ${{ steps.p.outputs.dir }}
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: ./.github/actions/setup-studio
+      - id: p
+        name: "Suara, timing, musik, bundle"
+        working-directory: studio
+        env:
+          IN_EP: ${{ needs.naskah.outputs.ep }}
+          IN_CHUNKS: ${{ inputs.chunks }}
+        run: python3 pipeline/video.py prepare
+      - if: steps.p.outputs.ready == 'true'
+        uses: actions/upload-artifact@v6
+        with:
+          name: work-${{ steps.p.outputs.dir }}
+          path: |
+            studio/work/${{ steps.p.outputs.dir }}
+            !studio/work/${{ steps.p.outputs.dir }}/node_modules
+            !studio/work/${{ steps.p.outputs.dir }}/in
+          retention-days: 3
+
+  render:
+    needs: prepare
+    if: ${{ !cancelled() && needs.prepare.outputs.ready == 'true' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(format('[{0}]', needs.prepare.outputs.parts)) }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: ./.github/actions/setup-studio
+      - uses: actions/download-artifact@v7
+        with: {name: 'work-${{ needs.prepare.outputs.dir }}', path: 'studio/work/${{ needs.prepare.outputs.dir }}'}
+      - name: "Render potongan ${{ matrix.part }}"
+        working-directory: studio
+        run: python3 pipeline/video.py render --ep ${{ needs.prepare.outputs.ep }} --part ${{ matrix.part }}
+      - uses: actions/upload-artifact@v6
+        with:
+          name: part-${{ needs.prepare.outputs.dir }}-${{ matrix.part }}
+          path: studio/work/${{ needs.prepare.outputs.dir }}/parts/*.mp4
+          retention-days: 3
+
+  finish:
+    needs: [prepare, render]
+    if: ${{ !cancelled() && needs.prepare.outputs.ready == 'true' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: ./.github/actions/setup-studio
+      - uses: actions/download-artifact@v7
+        with: {name: 'work-${{ needs.prepare.outputs.dir }}', path: 'studio/work/${{ needs.prepare.outputs.dir }}'}
+      - uses: actions/download-artifact@v7
+        with: {pattern: 'part-${{ needs.prepare.outputs.dir }}-*', path: 'studio/work/${{ needs.prepare.outputs.dir }}/parts', merge-multiple: true}
+      - name: "Gabung, cek, thumbnail, caption, Release"
+        working-directory: studio
+        run: python3 pipeline/video.py finish --ep ${{ needs.prepare.outputs.ep }}
+      - uses: actions/upload-artifact@v6
+        with:
+          name: hasil-${{ needs.prepare.outputs.dir }}
+          path: studio/out/
+          retention-days: 14
+      - working-directory: studio
+        run: 'bash pipeline/commit.sh "tetangga: video episode ${{ needs.prepare.outputs.ep }} selesai"'
+
+  lapor_gagal:
+    needs: [naskah, prepare, render, finish]
+    if: failure()
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Buat issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Generate video GAGAL ($(date +%F))" \
+            --body "Run gagal: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} (pemicu: ${{ github.event_name }}). Buka link, lihat langkah yang merah, lalu jalankan ulang."

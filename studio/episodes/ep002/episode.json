@@ -1,0 +1,353 @@
+{
+ "ep": 2,
+ "title": "PINJEM BENTAR DOANG",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Sabtu pagi gue lagi nyuci mobil kesayangan, sambil siul-siul. Tiba-tiba ada suara dari belakang.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kilau",
+     "at": 5.0
+    },
+    {
+     "type": "kaget",
+     "at": 9.0
+    },
+    {
+     "type": "zoom",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MOBILNYA NGANGGUR?",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Bud, mobilnya nganggur kan?",
+     "at": 11.0
+    }
+   ],
+   "badge": "Mobil Pertama · Part 2"
+  },
+  {
+   "key": "sejam",
+   "text": "Katanya pinjem bentar. Ke pasar doang, beli ikan. Sejam. Paling lama dua jam.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "garuk_kepala",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PINJEM BENTAR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Sejam doang, Bud!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "jurus",
+   "text": "Gue belum selesai ngomong, dia udah ngerangkul. Terus keluar jurus andalannya.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ketawa",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "JURUS ANDALAN",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Namanya juga tetangga!",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "rani",
+   "text": "Rani udah berdiri di pintu. Matanya bilang: inget janji kemarin.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "teras",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "kilat",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "tone": "tegang",
+   "kenalan": {
+    "nama": "RANI",
+    "peran": "istri Budi, realistis"
+   },
+   "dimas": {
+    "action": "malu",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ISTRI SUDAH MELOTOT",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas. Inget janji.",
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "key": "melas",
+   "text": "Terus Pak Agus pasang muka melas. Katanya mau beliin ikan buat anaknya. Padahal anaknya kuliah di Jogja.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "krik",
+     "at": 17
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "nangis",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MUKA MELAS",
+   "bubbles": []
+  },
+  {
+   "key": "kunci",
+   "text": "Dan entah gimana caranya, sepuluh detik kemudian... mobil gue udah jalan duluan.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih"
+   },
+   "focus": "mobil",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "whoosh"
+   ],
+   "events": [
+    {
+     "type": "mobil_pergi",
+     "at": 10.0
+    },
+    {
+     "type": "melongo",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KUNCI PINDAH TANGAN",
+   "bubbles": []
+  },
+  {
+   "key": "koper",
+   "text": "Yang bikin gue curiga, di jok belakang ada koper, kasur lipat, sama kandang ayam.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "jalan",
+   "motion": "drop",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 14,
+     "text": "Isi jok: koper, kasur lipat, kandang ayam"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SEJAM KATANYA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Sejam versi siapa, Mas?",
+     "at": 3.0
+    }
+   ]
+  }
+ ],
+ "comment": {
+  "akun": "",
+  "text": ""
+ },
+ "captions": {
+  "tiktok": "Pinjem sejam katanya... kok bawa kandang ayam? Part 2 #tetanggakokgitusih #tetangga #relate #komedi",
+  "instagram": "Pinjem sejam katanya... kok bawa kandang ayam?\n\nPak Agus makin menjadi. Menurut kamu, Budi harus gimana? Tebak di komentar!\n\n#tetanggakokgitusih #tetangga #komedi #relate",
+  "youtube_title": "Tetangga Pinjem Mobil Sejam | Part 2 #shorts",
+  "youtube_description": "Pinjem sejam katanya... kok bawa kandang ayam? Serial Tetangga Kok Gitu Sih?! Part 2. #tetangga #komedi #animasi"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "PINJEM|BENTAR|DOANG",
+  "hl": 2,
+  "sub": "Part 2"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Mobil Pertama",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Sejam versi Pak Agus berapa lama?",
+  "part": 2,
+  "total": 5
+ },
+ "note": "Pak Agus pinjem mobil sejam, ternyata bawa koper",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 3 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ }
+}

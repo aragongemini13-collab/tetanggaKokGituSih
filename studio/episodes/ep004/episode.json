@@ -1,0 +1,381 @@
+{
+ "ep": 4,
+ "title": "YANG SALAH BENSINNYA",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Setengah sepuluh malam, pagar gue digedor kayak mau digusur.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "gedor",
+     "at": 5.0
+    },
+    {
+     "type": "kaget",
+     "at": 5.0
+    },
+    {
+     "type": "zoom",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "jam": "21.30",
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "PAGAR DIGEDOR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "BUD! Mobil lu ngerjain gue!",
+     "at": 7.0
+    }
+   ],
+   "badge": "Mobil Pertama · Part 4"
+  },
+  {
+   "key": "salah",
+   "text": "Mogok di gerbang tol, diklaksonin satu antrean. Dan yang salah... gue. Bensinnya tinggal segaris.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "YANG SALAH BUDI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Lu sengaja ya?!",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "logika",
+   "text": "Padahal pas dia pinjem, tangkinya penuh. Tiga hari yang lalu.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 9.0,
+     "text": "Logika Pak Agus: mobil lu, bensin lu"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "bicara",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "KAN FULL, PAK",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Kan full, Pak...",
+     "at": 3.0
+    },
+    {
+     "who": "orang",
+     "text": "Masa gue yang ngisi?!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "tini",
+   "text": "Bu Tini ikut nyamber. Katanya suaminya encok dorong mobil, gue harus tanggung jawab.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "keluarga_agus",
+    "count": 2,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "KOMPOR MELEDUK",
+   "bubbles": [
+    {
+     "who": "orang2",
+     "text": "Tanggung jawab dong, Mas!",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "luluh",
+   "text": "Terus nada Pak Agus turun. Mukanya melas, matanya berkaca-kaca. Dan gue... luluh lagi.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "krik",
+     "at": 13
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "nangis",
+    "where": null
+   },
+   "dimas": {
+    "action": "malu",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "LULUH LAGI",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Ya udah, gapapa, Pak",
+     "at": 12.0
+    }
+   ]
+  },
+  {
+   "key": "tagihan",
+   "text": "Detik itu juga mukanya cerah. Derek tiga ratus lima puluh ribu belum dibayar, dan besok mobilnya mau dipinjem lagi.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [],
+   "events": [
+    {
+     "type": "uang",
+     "at": 8.0
+    },
+    {
+     "type": "melongo",
+     "at": 18.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "Rp350.000",
+     "sub": "biaya derek, belum dibayar",
+     "at": 8.0
+    }
+   ],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ketawa",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "MALAH MAU PINJEM LAGI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Buat kondangan, Bud!",
+     "at": 17.0
+    }
+   ]
+  },
+  {
+   "key": "licik",
+   "text": "Oke. Gue kasih. Tapi kali ini... gue yang pegang kendali.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "teras",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [
+    {
+     "type": "ide",
+     "at": 4.0
+    },
+    {
+     "type": "zoom",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "melongo",
+    "where": null
+   },
+   "tone": "tegang",
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "SENYUM LICIK BUDI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas, kok senyum gitu?",
+     "at": 7.0
+    }
+   ]
+  }
+ ],
+ "comment": {
+  "akun": "",
+  "text": ""
+ },
+ "captions": {
+  "tiktok": "Mobil mogok, yang salah... yang punya mobil?! Part 4 #tetanggakokgitusih #tetangga #relate #komedi",
+  "instagram": "Mobil mogok, yang salah... yang punya mobil?!\n\nPak Agus makin menjadi. Menurut kamu, Budi harus gimana? Tebak di komentar!\n\n#tetanggakokgitusih #tetangga #komedi #relate",
+  "youtube_title": "Mobil Mogok, Yang Salah Pemiliknya | Part 4 #shorts",
+  "youtube_description": "Mobil mogok, yang salah... yang punya mobil?! Serial Tetangga Kok Gitu Sih?! Part 4. #tetangga #komedi #animasi"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "YANG SALAH|BENSINNYA",
+  "hl": 2,
+  "sub": "Part 4"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Mobil Pertama",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Apa rencana balas dendam Budi?",
+  "part": 4,
+  "total": 5
+ },
+ "note": "mobil mogok, Pak Agus nyalahin Budi, malah mau pinjem lagi",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 5 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ }
+}

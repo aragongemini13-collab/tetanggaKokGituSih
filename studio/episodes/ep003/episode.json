@@ -1,0 +1,326 @@
+{
+ "ep": 3,
+ "title": "SEJAM VERSI PAK AGUS",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Hari ketiga. Sejamnya Pak Agus udah tujuh puluh dua jam.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "jangkrik"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "jam": "21.00",
+   "dimas": {
+    "action": "nunggu",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "HARI KETIGA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas, sejamnya udah 72 jam.",
+     "at": 6.0
+    }
+   ],
+   "badge": "Mobil Pertama · Part 3"
+  },
+  {
+   "key": "chat",
+   "text": "Telepon gue nggak diangkat. Chat cuma dibaca, terus dibales kayak gini.",
+   "scene": "ruang",
+   "params": {
+    "variant": "rumah",
+    "time": "malam",
+    "board": "RUMAH KITA"
+   },
+   "focus": "orang",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 11
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "main_hp",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "CUMA DIBACA",
+   "hp": {
+    "dari": "Pak Agus",
+    "mode": "chat",
+    "pesan": "Lagi healing, Bud. Ikhlas ya",
+    "balas": "Itu mobil saya, Pak...",
+    "pesan2": ""
+   },
+   "bubbles": []
+  },
+  {
+   "key": "story",
+   "text": "Terus muncul story. Dia makan jagung bakar di atas kap mobil gue. Captionnya: mobil baru.",
+   "scene": "ruang",
+   "params": {
+    "variant": "rumah",
+    "time": "malam",
+    "board": "RUMAH KITA"
+   },
+   "focus": "orang",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 6.0
+    },
+    {
+     "type": "marah",
+     "at": 14.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "MOBIL BARU 😎",
+     "sub": "story Pak Agus di Puncak",
+     "at": 14.0
+    }
+   ],
+   "dimas": {
+    "action": "marah",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "MOBIL BARU KATANYA",
+   "bubbles": []
+  },
+  {
+   "key": "tini",
+   "text": "Besoknya gue samperin Bu Tini. Katanya suaminya lagi refreshing, jangan diganggu.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bu_tini",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "JANGAN DIGANGGU",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Kalau ikhlas jangan nagih!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "rani",
+   "text": "Rani udah siap lapor Pak RT. Gue malah nahan, takut dibilang ribut sama tetangga.",
+   "scene": "ruang",
+   "params": {
+    "variant": "rumah",
+    "time": "siang",
+    "board": "RUMAH KITA"
+   },
+   "focus": "orang",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "kesal",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "RANI MURKA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas! Kita yang dirugiin!",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "tol",
+   "text": "Sementara itu di jalan tol, lampu bensin mobil gue udah kedip-kedip dari tadi.",
+   "scene": "jalan_jakarta",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "lingkungan": "kota",
+    "toko": "spbu",
+    "ikon": "flyover",
+    "macet": true
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "klakson"
+   ],
+   "events": [
+    {
+     "type": "klakson",
+     "at": 9.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "BENSIN: E",
+     "sub": "mobil Budi, dibawa Pak Agus",
+     "at": 7.0
+    }
+   ],
+   "dimas": null,
+   "headline": "LAMPU BENSIN KEDIP",
+   "bubbles": []
+  },
+  {
+   "key": "mogok",
+   "text": "Mobil gue mati total di depan palang. Dan Pak Agus cuma nyebut satu nama... nama gue.",
+   "scene": "jalan_jakarta",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "lingkungan": "kota",
+    "toko": "spbu",
+    "ikon": "flyover",
+    "macet": true
+   },
+   "focus": "jalan",
+   "motion": "pull",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "klakson"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 3.0
+    },
+    {
+     "type": "kaget",
+     "at": 15.0
+    }
+   ],
+   "signs": [],
+   "dimas": null,
+   "headline": "MOGOK DI TOL",
+   "bubbles": []
+  }
+ ],
+ "comment": {
+  "akun": "",
+  "text": ""
+ },
+ "captions": {
+  "tiktok": "Sejam versi Pak Agus = 72 jam 😤 Part 3 #tetanggakokgitusih #tetangga #relate #komedi",
+  "instagram": "Sejam versi Pak Agus = 72 jam 😤\n\nPak Agus makin menjadi. Menurut kamu, Budi harus gimana? Tebak di komentar!\n\n#tetanggakokgitusih #tetangga #komedi #relate",
+  "youtube_title": "Mobil Dipinjam 3 Hari Gak Balik | Part 3 #shorts",
+  "youtube_description": "Sejam versi Pak Agus = 72 jam 😤 Serial Tetangga Kok Gitu Sih?! Part 3. #tetangga #komedi #animasi"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "SEJAM|= 72 JAM",
+  "hl": 2,
+  "sub": "Part 3"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Mobil Pertama",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Pak Agus mau ngapain ke Budi?",
+  "part": 3,
+  "total": 5
+ },
+ "note": "mobil tiga hari nggak balik, Pak Agus healing di Puncak",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 4 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ }
+}

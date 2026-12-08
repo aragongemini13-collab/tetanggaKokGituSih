@@ -1,0 +1,7 @@
+node_modules/
+studio/engine/build/
+studio/engine/stills/
+studio/work/
+studio/out/
+__pycache__/
+*.pyc

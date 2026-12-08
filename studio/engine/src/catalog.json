@@ -1,0 +1,1259 @@
+{
+ "version": 1,
+ "times": [
+  "pagi",
+  "siang",
+  "sore",
+  "malam"
+ ],
+ "weathers": [
+  "cerah",
+  "mendung",
+  "hujan",
+  "badai",
+  "salju"
+ ],
+ "motions": [
+  "push",
+  "pull",
+  "orbit",
+  "pan",
+  "rise",
+  "drop",
+  "static",
+  "travel"
+ ],
+ "moods": [
+  "lucu",
+  "canggung",
+  "hangat",
+  "tegang",
+  "sedih",
+  "tenang",
+  "misteri",
+  "harapan"
+ ],
+ "sfx": [
+  "air_deras",
+  "alarm",
+  "angin",
+  "api",
+  "boing",
+  "burung",
+  "ding",
+  "gemuruh",
+  "hujan",
+  "jangkrik",
+  "kapal",
+  "keramaian",
+  "kereta_kuda",
+  "klakson",
+  "krik",
+  "langkah",
+  "laut",
+  "ledakan",
+  "lonceng",
+  "mesin",
+  "mesin_ketik",
+  "motor",
+  "pesawat",
+  "petir",
+  "salju",
+  "sirene",
+  "tawa",
+  "tepuk",
+  "whoosh"
+ ],
+ "people_types": {
+  "pak_agus": "Pak Agus, tetangga sebelah (kaos oblong, kumis, perut buncit, muka tembok)",
+  "bu_tini": "Bu Tini, istri Pak Agus (daster pink, sanggul, kacamata, nyinyir)",
+  "rani": "Rani, istri Budi (hijab hijau tua, realistis, gampang kesal)",
+  "keluarga_agus": "Pak Agus dan Bu Tini berdua (pakai count 2; orang = Pak Agus, orang2 = Bu Tini)",
+  "warga": "warga kampung (peci, hijab, kaos)",
+  "anak_muda": "anak muda kota (kaos, topi)",
+  "ibu_ibu": "ibu-ibu berhijab",
+  "bapak_bapak": "bapak-bapak (batik, peci, kumis)",
+  "petugas": "petugas/pegawai berseragam putih",
+  "ojol": "driver ojol berjaket hijau",
+  "satpam": "satpam berseragam biru tua",
+  "pelajar": "anak sekolah berseragam",
+  "modern": "pekerja kantoran",
+  "sari": "Sari, gebetan Dimas (berhijab pink)",
+  "pak_harjo": "Pak Harjo, ayah Sari (peci, batik, kumis)",
+  "bu_ratmi": "Bu Ratmi, ibu kos (gamis, berkacamata)",
+  "bang_jarwo": "Bang Jarwo, sesama ojol (jaket hijau, topi, kumis)",
+  "ibu_dimas": "Ibu Dimas (gamis, hijab krem)",
+  "mbak_rina": "Mbak Rina, pemilik katering",
+  "koko_hendra": "Koko Hendra, pesaing usaha (kemeja, kacamata)",
+  "mahasiswa": "mahasiswa",
+  "emak": "ibu-ibu emak",
+  "kantoran": "pegawai kantoran",
+  "mbak": "karyawati muda",
+  "nenek": "nenek",
+  "kakek": "kakek berpeci",
+  "turis": "turis berkacamata hitam",
+  "dokter": "dokter berjas putih",
+  "artis": "seleb berkacamata hitam",
+  "kurir": "kurir paket",
+  "chef": "koki bertopi putih",
+  "parkir": "tukang parkir berompi oranye",
+  "ondel_ondel": "ondel-ondel",
+  "pedagang": "pedagang bercelemek",
+  "pelanggan": "pembeli/pelanggan",
+  "pengamen": "pengamen jalanan",
+  "mpok_atun": "Mpok Atun, tetangga kos yang hobi gosip (tokoh sampingan baru)",
+  "ucup": "Ucup, anak kos sebelah, gamer, suka minjem barang (tokoh sampingan baru)",
+  "pak_rt": "Pak RT Darmo, bijak tapi suka ceramah panjang (tokoh sampingan baru)",
+  "mang_ujang": "Mang Ujang, tukang bakso langganan, sumber info (tokoh sampingan baru)",
+  "cici_mei": "Cici Mei, pemilik toko kelontong, perhitungan tapi baik (tokoh sampingan baru)",
+  "mbak_kantoran": "mbak kantoran (blazer, tas jinjing, sibuk main HP)",
+  "bapak_gendut": "bapak berbadan besar (motor sampai ambles)",
+  "emak_belanja": "emak pulang belanja (bawa kresek di dua tangan)",
+  "mahasiswa_telat": "mahasiswa telat kelas (ransel)",
+  "anak_sekolah": "anak sekolah berseragam (ransel)",
+  "abg_selfie": "ABG yang selfie terus di jok belakang",
+  "bule": "turis bule backpacker (ransel besar, kacamata hitam)",
+  "opang": "ojek pangkalan (rompi, topi) yang suka melarang ojol jemput",
+  "kasir": "kasir/pegawai resto (celemek)",
+  "petugas_spbu": "petugas SPBU (seragam merah)",
+  "vlogger": "vlogger/konten kreator bawa tongsis, ngerekam terus",
+  "pengantin": "pengantin perempuan bergaun putih + siger, telat ke akad",
+  "ustadz": "pak ustadz berpeci, berjenggot, kalem",
+  "pelari": "pelari berkaos olahraga + ikat kepala, buru-buru ke garis start",
+  "ibu_bayi": "ibu menggendong bayi",
+  "pedagang_sayur": "pedagang sayur bawa keranjang ke pasar",
+  "cosplayer": "cosplayer rambut wig biru mencolok, mau ke event",
+  "raka": "RAKA: ojol muda saingan Dimas, kacamata hitam, suka pamer orderan (tokoh tetap)",
+  "polisi": "polisi lalu lintas (seragam cokelat, rompi stabilo, helm putih, peluit/buku tilang); galak saat razia tapi juga menolong",
+  "dishub": "petugas Dishub (biru, rompi stabilo) razia parkir/ngetem liar",
+  "satpol_pp": "Satpol PP (seragam khaki, baret) penertiban",
+  "hansip": "hansip/linmas kampung (hijau, baret)",
+  "damkar": "petugas pemadam kebakaran (helm kuning)",
+  "copet": "copet/jambret (hoodie, kupluk, masker) kabur bawa tas; selalu ketahuan",
+  "maling_helm": "maling helm di parkiran (hoodie, masker) bawa helm curian",
+  "penipu": "penipu order fiktif (kacamata hitam, senyum licik, pegang HP)",
+  "preman": "preman pasar minta uang keamanan (jaket kulit, kacamata hitam)",
+  "mata_elang": "debt collector \"mata elang\" yang suka nyetop motor di jalan (jaket kulit, pegang HP)"
+ },
+ "people_actions": [
+  "angkat_bahu",
+  "bicara",
+  "diam",
+  "garuk_kepala",
+  "hormat",
+  "joget",
+  "kabur",
+  "kejar",
+  "kesal",
+  "ketawa",
+  "lari",
+  "main_hp",
+  "marah",
+  "melongo",
+  "menatap",
+  "mengendap",
+  "menunjuk",
+  "mikir",
+  "nangis",
+  "ngakak",
+  "panik",
+  "salaman",
+  "selebrasi",
+  "selfie",
+  "sorak",
+  "stop",
+  "syukur",
+  "tepuk_tangan",
+  "tidur",
+  "tilang",
+  "tiup_peluit"
+ ],
+ "global_events": [
+  "bingung",
+  "boing",
+  "cinta",
+  "freeze",
+  "guncang",
+  "ide",
+  "jatuh",
+  "kaget",
+  "keringat",
+  "kesal",
+  "ketawa",
+  "kilat",
+  "krik",
+  "malu",
+  "marah",
+  "melongo",
+  "ngakak",
+  "redup",
+  "sirene",
+  "tepuk",
+  "tertangkap",
+  "tilang",
+  "uang",
+  "zoom"
+ ],
+ "regions": {
+  "dunia": [
+   -170,
+   190,
+   -58,
+   78
+  ],
+  "indonesia": [
+   94,
+   142,
+   -12,
+   7
+  ],
+  "sumatra": [
+   94,
+   109,
+   -7,
+   6.5
+  ],
+  "jawa_bali": [
+   104,
+   117,
+   -9.5,
+   -5
+  ],
+  "sulawesi_maluku": [
+   118,
+   132,
+   -9,
+   3
+  ],
+  "papua_nusa": [
+   114,
+   142,
+   -11,
+   1
+  ],
+  "asia_tenggara": [
+   92,
+   128,
+   -12,
+   22
+  ],
+  "samudra_hindia": [
+   40,
+   125,
+   -38,
+   25
+  ],
+  "asia_timur": [
+   100,
+   150,
+   18,
+   50
+  ],
+  "asia_selatan": [
+   60,
+   98,
+   5,
+   36
+  ],
+  "timur_tengah": [
+   25,
+   65,
+   10,
+   42
+  ],
+  "eropa": [
+   -12,
+   40,
+   34,
+   66
+  ],
+  "afrika": [
+   -20,
+   55,
+   -36,
+   38
+  ],
+  "amerika_utara": [
+   -130,
+   -60,
+   15,
+   60
+  ],
+  "amerika_selatan": [
+   -85,
+   -32,
+   -56,
+   14
+  ],
+  "australia": [
+   110,
+   158,
+   -45,
+   -8
+  ],
+  "pasifik": [
+   120,
+   290,
+   -45,
+   45
+  ],
+  "atlantik": [
+   -85,
+   20,
+   -10,
+   62
+  ],
+  "kutub_utara": [
+   -180,
+   180,
+   55,
+   85
+  ]
+ },
+ "scenes": {
+  "jalan_jakarta": {
+   "desc": "Jalan kota Jakarta untuk adegan narik ojol: jalan raya dengan mobil, angkot, bus, motor; trotoar dengan toko di depan kamera (params.toko); ikon Jakarta opsional (Monas jauh, KRL layang, JPO); bisa macet; lingkungan kota (gedung) atau kampung (rumah rendah). Lingkungan sepi = pinggiran tanpa gedung (semak, pohon, bukit). Detail: kabel listrik, kucing, jemuran (kampung), uap warteg, pejalan kaki (berpayung saat hujan). Toko resto/boba = antrean ojol nunggu pesanan di depan konter PICKUP ONLINE; masjid = teras masjid tempat ojol berteduh/istirahat; tambal_ban = lapak tambal ban pinggir jalan; ikon flyover = kolong jalan layang tempat ojol berteduh saat hujan.",
+   "params": {
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "terik",
+     "mendung",
+     "gerimis",
+     "hujan",
+     "badai",
+     "banjir",
+     "berangin",
+     "pelangi",
+     "berkabut"
+    ],
+    "lingkungan": [
+     "kota",
+     "kampung",
+     "sepi"
+    ],
+    "toko": [
+     "minimarket",
+     "warteg",
+     "pasar",
+     "stasiun",
+     "halte",
+     "spbu",
+     "bengkel",
+     "apotek",
+     "klinik",
+     "sekolah",
+     "mal",
+     "pangkalan",
+     "ruko",
+     "kios",
+     "resto",
+     "boba",
+     "masjid",
+     "tambal_ban",
+     "kampus",
+     "rumah_sakit",
+     "terminal",
+     "pos_polisi"
+    ],
+    "ikon": [
+     "none",
+     "monas",
+     "krl",
+     "jpo",
+     "flyover"
+    ],
+    "macet": [
+     false,
+     true
+    ]
+   },
+   "focus": [
+    "jalan",
+    "motor",
+    "trotoar",
+    "toko",
+    "orang",
+    "luas",
+    "langit",
+    "semak"
+   ],
+   "events": [
+    "klakson",
+    "hujan",
+    "krl_lewat",
+    "lampu_merah"
+   ],
+   "people": true
+  },
+  "kos": {
+   "desc": "Kamar kos Dimas yang sempit: kasur lantai, lemari, kipas angin, jendela, jaket & helm ojol, celengan babi (tabungan) di meja, pintu ke lorong (kos Bu Ratmi). Untuk adegan santai, menghitung tabungan, telepon ibu/Sari, ditagih uang kos.",
+   "params": {
+    "time": [
+     "siang",
+     "malam"
+    ],
+    "warna": [
+     "krem",
+     "hijau"
+    ],
+    "tabungan": "teks label celengan <= 18 huruf, mis. 'Rp 1.150.000'",
+    "board": "tulisan poster dinding <= 20 huruf"
+   },
+   "focus": [
+    "kamar",
+    "orang",
+    "celengan",
+    "kasur",
+    "pintu",
+    "luas"
+   ],
+   "events": [
+    "celengan",
+    "lampu_mati",
+    "ketuk_pintu"
+   ],
+   "people": true
+  },
+  "gang": {
+   "desc": "Gang sempit kampung kota: rumah berdempetan, jemuran melintang, kabel listrik, kucing, motor parkir, warung kecil, pot tanaman, got. Untuk adegan ke rumah penumpang, tetangga gosip, jalan pintas, banjir gang.",
+   "params": {
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "terik",
+     "mendung",
+     "gerimis",
+     "hujan",
+     "badai",
+     "banjir",
+     "berangin",
+     "pelangi",
+     "berkabut"
+    ],
+    "nama": "nama warung kecil <= 18 huruf"
+   },
+   "focus": [
+    "gang",
+    "orang",
+    "warung",
+    "jemuran",
+    "kucing",
+    "luas"
+   ],
+   "events": [
+    "motor_lewat",
+    "hujan",
+    "kucing_lari"
+   ],
+   "people": true
+  },
+  "kantor_pelayanan": {
+   "desc": "Aula kantor pelayanan publik yang ramai: loket 1-3, layar nomor antrean, tali antrean, kursi tunggu penuh orang, mesin ambil nomor, jam dinding, pintu masuk. Untuk keresahan antre, birokrasi, pelayanan lambat, serobot antrean, berkas kurang.",
+   "params": {
+    "jenis": [
+     "kelurahan",
+     "bank",
+     "rumah_sakit",
+     "samsat"
+    ],
+    "board": "teks poster pendek <= 24 huruf"
+   },
+   "focus": [
+    "antrean",
+    "orang",
+    "loket",
+    "mesin",
+    "kursi",
+    "jam",
+    "luas"
+   ],
+   "events": [
+    "nomor_naik",
+    "loket_tutup",
+    "jam_cepat"
+   ],
+   "people": true
+  },
+  "warung": {
+   "desc": "Warung pinggir jalan kampung: etalase toples, renceng sachet, bangku panjang, gerobak bakso, motor parkir, angkot, ojol lewat. Untuk keresahan ngutang, harga naik, nongkrong, parkir, tetangga, jalanan kampung.",
+   "params": {
+    "time": [
+     "siang",
+     "sore",
+     "malam",
+     "pagi"
+    ],
+    "weather": [
+     "cerah",
+     "terik",
+     "mendung",
+     "gerimis",
+     "hujan",
+     "badai",
+     "banjir",
+     "berangin",
+     "pelangi",
+     "berkabut"
+    ],
+    "warna": [
+     "biru",
+     "hijau",
+     "kuning"
+    ],
+    "nama": "nama warung pendek <= 20 huruf"
+   },
+   "focus": [
+    "orang",
+    "bangku",
+    "warung",
+    "gerobak",
+    "jalan",
+    "luas"
+   ],
+   "events": [
+    "motor_lewat",
+    "hujan",
+    "mati_lampu"
+   ],
+   "people": true
+  },
+  "ruang": {
+   "desc": "Ruangan dalam. Tulisan papan/poster dari params.board.",
+   "params": {
+    "variant": [
+     "kelas",
+     "kantor",
+     "lab",
+     "rumah",
+     "ruang_kontrol",
+     "museum",
+     "perpustakaan",
+     "ruang_sidang"
+    ],
+    "time": [
+     "siang",
+     "malam"
+    ],
+    "board": "teks pendek <= 24 huruf"
+   },
+   "focus": [
+    "luas",
+    "meja",
+    "papan",
+    "orang"
+   ],
+   "events": [
+    "gempa",
+    "lampu_mati",
+    "alarm"
+   ],
+   "people": true
+  },
+  "kota_modern": {
+   "desc": "Kota modern: gedung tinggi, jalan, mobil.",
+   "params": {
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "mendung",
+     "hujan",
+     "badai",
+     "salju"
+    ],
+    "state": [
+     "normal",
+     "gempa",
+     "banjir",
+     "asap",
+     "padam"
+    ]
+   },
+   "focus": [
+    "luas",
+    "jalan",
+    "gedung",
+    "atap"
+   ],
+   "events": [
+    "gempa",
+    "banjir",
+    "lampu_mati",
+    "sirene"
+   ],
+   "people": true
+  },
+  "sawah": {
+   "desc": "Sawah/ladang dan desa petani. Bisa subur, kering, gagal panen, atau banjir.",
+   "params": {
+    "state": [
+     "subur",
+     "kering",
+     "gagal_panen",
+     "banjir"
+    ],
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "mendung",
+     "hujan"
+    ]
+   },
+   "focus": [
+    "luas",
+    "petani",
+    "desa"
+   ],
+   "events": [
+    "hujan",
+    "kering",
+    "banjir"
+   ],
+   "people": true
+  },
+  "pelabuhan": {
+   "desc": "Pelabuhan dengan dermaga, gudang, kapal.",
+   "params": {
+    "era": [
+     "lama",
+     "modern"
+    ],
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "mendung",
+     "hujan"
+    ],
+    "state": [
+     "normal",
+     "tsunami",
+     "api"
+    ]
+   },
+   "focus": [
+    "luas",
+    "dermaga",
+    "kapal",
+    "gudang"
+   ],
+   "events": [
+    "gelombang",
+    "api"
+   ],
+   "people": true
+  },
+  "bandara": {
+   "desc": "Bandara dengan landasan, terminal, menara.",
+   "params": {
+    "time": [
+     "malam",
+     "siang",
+     "sore",
+     "pagi"
+    ],
+    "action": [
+     "mendarat",
+     "lepas_landas",
+     "parkir"
+    ]
+   },
+   "focus": [
+    "luas",
+    "landasan",
+    "terminal"
+   ],
+   "events": [
+    "mendarat",
+    "sorak"
+   ],
+   "people": true
+  },
+  "pesawat_dalam": {
+   "desc": "Interior pesawat: kokpit (panel 4 mesin) atau kabin penumpang.",
+   "params": {
+    "variant": [
+     "kokpit",
+     "kabin"
+    ]
+   },
+   "focus": [
+    "luas",
+    "panel",
+    "kaca",
+    "penumpang"
+   ],
+   "events": [
+    "mesin_mati",
+    "alarm",
+    "asap",
+    "cahaya_aneh"
+   ],
+   "people": true
+  },
+  "langit": {
+   "desc": "Langit dengan objek: pesawat, meteor, komet, gerhana, aurora, satelit, balon udara.",
+   "params": {
+    "object": [
+     "pesawat",
+     "meteor",
+     "komet",
+     "gerhana",
+     "aurora",
+     "satelit",
+     "balon"
+    ],
+    "time": [
+     "malam",
+     "siang",
+     "sore",
+     "pagi"
+    ]
+   },
+   "focus": [
+    "luas",
+    "objek",
+    "bawah"
+   ],
+   "events": [
+    "mesin_mati",
+    "jatuh",
+    "ledakan",
+    "nyala"
+   ],
+   "people": false
+  },
+  "papan": {
+   "desc": "Papan bergambar 1-3 panel untuk menjelaskan sebab-akibat/pesan. Isi params.panels [{title, icon}].",
+   "params": {
+    "panels": "list 1-3 {title <= 16 huruf, icon}",
+    "time": [
+     "siang",
+     "malam"
+    ]
+   },
+   "icons": [
+    "gempa",
+    "laut_surut",
+    "bukit",
+    "rumah",
+    "api",
+    "air",
+    "angin",
+    "pesawat",
+    "kapal",
+    "orang",
+    "uang",
+    "kalender",
+    "termometer",
+    "salju",
+    "matahari",
+    "gunung",
+    "buku",
+    "radio",
+    "obat",
+    "panah"
+   ],
+   "focus": [
+    "luas",
+    "panel1",
+    "panel2",
+    "panel3"
+   ],
+   "events": [
+    "panel"
+   ],
+   "people": true
+  },
+  "angka": {
+   "desc": "Panggung infografis: angka besar yang menghitung naik. params.items: 1-3 {value angka, sub teks}.",
+   "params": {
+    "items": "list 1-3 {value, sub}",
+    "theme": [
+     "gelap",
+     "terang"
+    ]
+   },
+   "focus": [
+    "luas",
+    "angka1",
+    "angka2",
+    "angka3"
+   ],
+   "events": [
+    "hitung"
+   ],
+   "people": false
+  },
+  "hutan": {
+   "desc": "Hutan tropis dengan sungai.",
+   "params": {
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "state": [
+     "normal",
+     "kebakaran",
+     "asap",
+     "longsor",
+     "banjir"
+    ]
+   },
+   "focus": [
+    "luas",
+    "pohon",
+    "sungai"
+   ],
+   "events": [
+    "api",
+    "longsor",
+    "banjir"
+   ],
+   "people": true
+  },
+  "desa_pesisir": {
+   "desc": "Kampung pesisir tropis: rumah panggung, perahu, pantai, bukit di belakang.",
+   "params": {
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "mendung",
+     "hujan",
+     "badai"
+    ],
+    "state": [
+     "normal",
+     "surut",
+     "gelombang_jauh",
+     "banjir",
+     "kumpul_api"
+    ],
+    "era": [
+     "modern",
+     "lama"
+    ]
+   },
+   "focus": [
+    "luas",
+    "rumah",
+    "pantai",
+    "bukit",
+    "laut",
+    "api"
+   ],
+   "events": [
+    "surut",
+    "gelombang",
+    "gempa",
+    "lari"
+   ],
+   "people": true
+  },
+  "kota_lama": {
+   "desc": "Kota tua abad 17-20: gaya kolonial (Batavia), Eropa, atau Asia. Kereta kuda, lampu gas.",
+   "params": {
+    "style": [
+     "kolonial",
+     "eropa",
+     "asia"
+    ],
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "mendung",
+     "hujan",
+     "salju"
+    ],
+    "state": [
+     "normal",
+     "gempa",
+     "banjir",
+     "kebakaran",
+     "asap"
+    ]
+   },
+   "focus": [
+    "luas",
+    "jalan",
+    "gedung",
+    "alun"
+   ],
+   "events": [
+    "gempa",
+    "api",
+    "banjir",
+    "lampu_mati"
+   ],
+   "people": true
+  },
+  "laut": {
+   "desc": "Laut lepas dengan kapal. Bisa badai, gelombang tsunami, atau gunung meletus di kejauhan.",
+   "params": {
+    "vessel": [
+     "kapal_layar",
+     "kapal_uap",
+     "perahu",
+     "kapal_modern",
+     "armada"
+    ],
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "mendung",
+     "hujan",
+     "badai"
+    ],
+    "hazard": [
+     "none",
+     "tsunami",
+     "gunung_jauh",
+     "es"
+    ]
+   },
+   "focus": [
+    "luas",
+    "kapal",
+    "dek",
+    "cakrawala"
+   ],
+   "events": [
+    "gelombang",
+    "petir",
+    "meletus_jauh",
+    "tenggelam"
+   ],
+   "people": true
+  },
+  "gunung": {
+   "desc": "Gunung api dengan desa di kaki dan laut. Tahap letusan bisa berubah lewat event.",
+   "params": {
+    "stage": [
+     "tenang",
+     "berasap",
+     "meletus",
+     "awan_panas"
+    ],
+    "time": [
+     "siang",
+     "pagi",
+     "sore",
+     "malam"
+    ],
+    "setting": [
+     "pulau_laut",
+     "daratan"
+    ]
+   },
+   "focus": [
+    "luas",
+    "kawah",
+    "desa",
+    "laut",
+    "langit"
+   ],
+   "events": [
+    "meletus",
+    "awan_panas",
+    "abu_turun",
+    "gempa"
+   ],
+   "people": true
+  },
+  "stasiun_krl": {
+   "desc": "Peron stasiun KRL: kereta di jalur, garis kuning, papan jadwal, gerbang tap, bangku, komuter berdiri. Untuk jemput/antar penumpang dari stasiun, desak-desakan, kereta telat, opang di stasiun.",
+   "params": {
+    "time": [
+     "pagi",
+     "siang",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "terik",
+     "mendung",
+     "gerimis",
+     "hujan",
+     "badai",
+     "banjir",
+     "berangin",
+     "pelangi",
+     "berkabut"
+    ],
+    "stasiun": "nama stasiun pendek <= 22 huruf",
+    "tujuan": "tujuan kereta di papan <= 18 huruf"
+   },
+   "focus": [
+    "orang",
+    "peron",
+    "kereta",
+    "papan",
+    "gerbang",
+    "luas"
+   ],
+   "events": [
+    "kereta_datang",
+    "pintu_tutup",
+    "pengumuman"
+   ],
+   "people": true
+  },
+  "mal": {
+   "desc": "Lobi mal: lantai mengkilap, toko dua lantai, eskalator, spanduk diskon, meja informasi, satpam, jalur drop off tempat ojol menunggu. Untuk jemput di mal, antre di lobi, penumpang belanja banyak, diusir satpam.",
+   "params": {
+    "promo": "tulisan spanduk <= 14 huruf",
+    "weather": [
+     "cerah",
+     "hujan"
+    ]
+   },
+   "focus": [
+    "orang",
+    "lobi",
+    "toko",
+    "eskalator",
+    "dropoff",
+    "luas"
+   ],
+   "events": [
+    "diskon",
+    "hujan"
+   ],
+   "people": true
+  },
+  "pasar": {
+   "desc": "Lorong pasar tradisional: lapak sayur/ikan/daging/bumbu/buah/telur beratap terpal, timbangan, kardus, genangan becek, pedagang dan pembeli ramai. Untuk antar emak belanja, beli titipan, tawar-menawar, motor lewat lorong sempit.",
+   "params": {
+    "time": [
+     "pagi",
+     "siang",
+     "sore"
+    ],
+    "weather": [
+     "cerah",
+     "terik",
+     "mendung",
+     "gerimis",
+     "hujan",
+     "badai",
+     "banjir",
+     "berangin",
+     "pelangi",
+     "berkabut"
+    ],
+    "nama": "nama pasar <= 18 huruf"
+   },
+   "focus": [
+    "orang",
+    "lapak",
+    "lorong",
+    "motor",
+    "luas"
+   ],
+   "events": [
+    "ditawar",
+    "becek",
+    "ramai"
+   ],
+   "people": true
+  },
+  "perumahan": {
+   "desc": "Gerbang perumahan elit: portal, pos satpam, rumah dua lantai, pohon palem, mobil mewah, anjing, papan TAMU WAJIB LAPOR. Untuk ojol ditahan satpam, antar ke rumah orang kaya, nyari blok rumah.",
+   "params": {
+    "time": [
+     "pagi",
+     "siang",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "terik",
+     "mendung",
+     "gerimis",
+     "hujan",
+     "badai",
+     "banjir",
+     "berangin",
+     "pelangi",
+     "berkabut"
+    ],
+    "nama": "nama perumahan <= 24 huruf"
+   },
+   "focus": [
+    "orang",
+    "gerbang",
+    "pos",
+    "jalan",
+    "motor",
+    "luas"
+   ],
+   "events": [
+    "portal_buka",
+    "anjing",
+    "lampu_taman"
+   ],
+   "people": true
+  },
+  "rumah_budi": {
+   "desc": "Depan rumah Budi dan rumah Pak Agus yang berdempetan di komplek perumahan sederhana: dua rumah satu lantai, carport, pagar besi rendah, tembok pembatas, jemuran Pak Agus, jalan komplek di depan, tiang listrik. params.carport = isi carport Budi (mobil = mobil baru Budi, motor_agus = motor butut Pak Agus nyerobot, kosong). Mobil Budi berwarna params.mobil. Event mobil_pergi = mobil Budi melaju pergi ke kanan; mobil_datang = mobil masuk; gedor = pagar Budi bergetar digedor; mata_merah = dua mata merah menyala di jendela Pak Agus (malam); lampu = lampu teras menyala; kilau = mobil berkilau.",
+   "params": {
+    "time": [
+     "pagi",
+     "siang",
+     "sore",
+     "malam"
+    ],
+    "weather": [
+     "cerah",
+     "terik",
+     "mendung",
+     "gerimis",
+     "hujan",
+     "berangin"
+    ],
+    "carport": [
+     "mobil",
+     "motor_agus",
+     "kosong"
+    ],
+    "mobil": [
+     "putih",
+     "merah",
+     "biru",
+     "silver",
+     "hitam"
+    ]
+   },
+   "focus": [
+    "pagar",
+    "carport",
+    "teras",
+    "mobil",
+    "jendela",
+    "jalan",
+    "luas"
+   ],
+   "events": [
+    "mobil_pergi",
+    "mobil_datang",
+    "gedor",
+    "mata_merah",
+    "lampu",
+    "kilau"
+   ],
+   "people": true
+  }
+ },
+ "dimas_actions": [
+  "angkat_bahu",
+  "angkut_barang",
+  "antar_makanan",
+  "berhenti",
+  "bicara",
+  "bonceng",
+  "diam",
+  "dorong_motor",
+  "garuk_kepala",
+  "hitung_uang",
+  "hormat",
+  "isi_bensin",
+  "jatuh",
+  "joget",
+  "kabur",
+  "kaget",
+  "kesal",
+  "lari",
+  "main_hp",
+  "makan",
+  "malu",
+  "marah",
+  "melongo",
+  "menunjuk",
+  "mikir",
+  "motor",
+  "nangis",
+  "ngakak",
+  "ngelap_keringat",
+  "ngetem",
+  "nunggu",
+  "nyari_alamat",
+  "panik",
+  "salaman",
+  "selebrasi",
+  "senang",
+  "serah_makanan",
+  "syukur",
+  "tambal_ban",
+  "telepon",
+  "tepok_jidat",
+  "tepuk_tangan",
+  "tidur",
+  "tidur_motor"
+ ],
+ "comedy_events": {
+  "kaget": "Dimas lompat kaget + tanda seru merah + bunyi",
+  "zoom": "kamera zoom dramatis cepat ke wajah",
+  "keringat": "tetes keringat di kepala Dimas",
+  "malu": "pipi Dimas merah",
+  "jatuh": "Dimas jatuh terjengkang (slapstick)",
+  "krik": "hening canggung + bunyi jangkrik",
+  "boing": "bunyi pegas lucu",
+  "tepuk": "badum-tss (punchline)",
+  "ketawa": "Dimas ketawa lebar",
+  "kesal": "wajah Dimas kesal",
+  "freeze": "FREEZE FRAME: gambar berhenti 2 detik + kartu teks lucu (isi \"text\" maks 40 huruf, mis. \"Dimas, 27 tahun, belum gajian\") + bunyi piringan hitam",
+  "cinta": "hati-hati merah melayang di atas kepala Dimas",
+  "uang": "lembaran uang beterbangan + bunyi cring",
+  "ide": "bola lampu menyala di atas kepala + ding",
+  "marah": "wajah marah + urat kesal + geraman",
+  "ngakak": "ketawa ngakak sampai keluar air mata",
+  "melongo": "mulut menganga, mata titik + bunyi tuing",
+  "bingung": "wajah bingung satu alis naik",
+  "sirene": "lampu merah-biru berkedip di layar + bunyi sirene",
+  "tilang": "surat tilang muncul di layar + bunyi peluit",
+  "tertangkap": "cap besar \"TERTANGKAP!\" + bunyi jreng"
+ }
+}

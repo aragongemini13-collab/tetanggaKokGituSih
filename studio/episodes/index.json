@@ -1,0 +1,36 @@
+{
+ "episodes": {
+  "1": {
+   "status": "menunggu_suara",
+   "voice_mode": "local",
+   "title": "MOBIL PERTAMA",
+   "arc": "Mobil Pertama",
+   "part": 1,
+   "updated": "2026-12-08 19:35:03"
+  },
+  "2": {
+   "status": "menunggu_suara",
+   "voice_mode": "local",
+   "title": "PINJEM BENTAR DOANG",
+   "arc": "Mobil Pertama",
+   "part": 2,
+   "updated": "2026-12-08 19:35:03"
+  },
+  "3": {
+   "status": "menunggu_suara",
+   "voice_mode": "local",
+   "title": "SEJAM VERSI PAK AGUS",
+   "arc": "Mobil Pertama",
+   "part": 3,
+   "updated": "2026-12-08 19:35:03"
+  },
+  "4": {
+   "status": "menunggu_suara",
+   "voice_mode": "local",
+   "title": "YANG SALAH BENSINNYA",
+   "arc": "Mobil Pertama",
+   "part": 4,
+   "updated": "2026-12-08 19:35:03"
+  }
+ }
+}
