@@ -33,12 +33,14 @@
    "updated": "2026-12-08 19:35:03"
   },
   "5": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "BALAS DENDAM LEGAL",
    "arc": "Mobil Pertama",
    "part": 5,
-   "updated": "2026-12-08 13:22:23"
+   "updated": "2026-12-08 13:37:09",
+   "video": "Tetangga_Ep005_BALAS_DENDAM_LEGAL.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-005"
   }
  }
 }
