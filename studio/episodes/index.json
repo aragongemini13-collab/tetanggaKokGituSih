@@ -21,12 +21,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-002"
   },
   "3": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "SEJAM VERSI PAK AGUS",
    "arc": "Mobil Pertama",
    "part": 3,
-   "updated": "2026-12-11 12:05:25"
+   "updated": "2026-12-11 12:20:23",
+   "video": "Tetangga_Ep003_SEJAM_VERSI_PAK_AGUS.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-003"
   },
   "4": {
    "status": "menunggu_suara",
