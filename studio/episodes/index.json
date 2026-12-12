@@ -31,12 +31,12 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-003"
   },
   "4": {
-   "status": "menunggu_suara",
-   "voice_mode": "local",
+   "status": "siap_video",
+   "voice_mode": "tts",
    "title": "YANG SALAH BENSINNYA",
    "arc": "Mobil Pertama",
    "part": 4,
-   "updated": "2026-12-08 19:35:03"
+   "updated": "2026-12-12 11:47:48"
   },
   "5": {
    "status": "selesai",
