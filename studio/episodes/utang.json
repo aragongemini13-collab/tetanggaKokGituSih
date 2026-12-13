@@ -24,6 +24,11 @@
    "barang": "Mobil",
    "status": "dipinjam",
    "sejak": 2
+  },
+  {
+   "barang": "Tali Tambang",
+   "status": "dipinjam",
+   "sejak": 6
   }
  ]
 }

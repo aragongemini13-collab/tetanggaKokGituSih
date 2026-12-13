@@ -1,0 +1,404 @@
+{
+ "ep": 6,
+ "title": "JEMURAN LINTAS BATAS",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Gerimis baru aja turun sore ini. Pas gue mau markir mobil, carport gue udah berubah jadi pasar loak.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing",
+    "hujan"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 7.0
+    },
+    {
+     "type": "zoom",
+     "at": 13.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "CARPORT JADI PASAR",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Ini jemuran siapa woy?!",
+     "at": 14.0
+    }
+   ],
+   "badge": "Jemuran Lintas Batas · Part 1"
+  },
+  {
+   "key": "jemuran_penuh",
+   "text": "Tiga jemuran besi penuh cucian Pak Agus nangkring megah, ngepas banget nutupin jalan masuk mobil gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "pan",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KOLOR DI ATAS KAP",
+   "bubbles": []
+  },
+  {
+   "key": "gaslight_agus",
+   "text": "Pas gue samperin baik-baik, Pak Agus malah nongol bawa kaos singlet rombeng.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "kenalan": {
+    "nama": "PAK AGUS",
+    "peran": "spesialis jemur sembarangan"
+   },
+   "dimas": {
+    "action": "bicara",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "NAMANYA JUGA TETANGGA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Numpang bentar ya, Bud!",
+     "at": 6.0
+    },
+    {
+     "who": "orang",
+     "text": "Namanya juga tetangga!",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "freeze_budi",
+   "text": "Batin gue mau meledak, tapi bibir gue malah otomatis bilang nggak apa-apa.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "static",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 6.0,
+     "text": "Budi, 32 tahun, gak enakan akut"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ketawa",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PENYAKIT GAK ENAKAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Iya Pak, santai aja...",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "papan_utang_sh",
+   "text": "Bahkan tali tambang jemuran itu pun barang gue yang dia pinjem dua bulan lalu.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "marah",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MODAL TALI TETANGGA",
+   "papan_utang": true,
+   "bubbles": []
+  },
+  {
+   "key": "teguran_rani",
+   "text": "Di dalam, Rani langsung natap gue tajem sambil megang centong nasi.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "sore",
+    "board": "Cicilan Ke-8"
+   },
+   "focus": "meja_makan",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 5.0
+    },
+    {
+     "type": "zoom",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "kenalan": {
+    "nama": "RANI",
+    "peran": "istri pencari keadilan"
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SINGA RUMAH BANGUN",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Kamu ngalah lagi, Mas?!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Gue kira udah kelar, ternyata Pak Agus keluar lagi gotong kasur kapuk basah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "hujan",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "petir",
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 6.0
+    },
+    {
+     "type": "boing",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TAMBAH SATU KASUR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Kasur numpang kap mobil ya!",
+     "at": 10.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Carport gue disulap jadi jemuran umum Pak Agus! #tetanggakokgitusih #tetangga #komedi #relate",
+  "instagram": "Musim hujan bikin tetangga makin kreatif nyerobot carport. Kira-kira kasur kapuknya beneran ditaruh di kap mobil nggak tuh? Tulis tebakan kalian di kolom komentar!",
+  "youtube_title": "Carport Diserobot Buat Jemuran Tetangga! #shorts",
+  "youtube_description": "Niat neduhin mobil baru, carport Budi malah dipenuhin jemuran baju sama kasur Pak Agus. Simak kelanjutannya di part berikutnya! #tetanggakokgitusih #animasi #komedi"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "CARPORTKU|JADI TEMPAT|JEMURAN?!",
+  "hl": 3,
+  "sub": "Part 1"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Jemuran Lintas Batas",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Kasurnya beneran ditaruh di kap mobil?",
+  "part": 1,
+  "total": 4
+ },
+ "note": "Musim hujan, Pak Agus mindahin jemuran sekeluarga ke carport Budi",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 2 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Tali Tambang",
+   "status": "baru"
+  }
+ ]
+}
