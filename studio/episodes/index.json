@@ -51,12 +51,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-005"
   },
   "6": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "JEMURAN LINTAS BATAS",
    "arc": "Jemuran Lintas Batas",
    "part": 1,
-   "updated": "2026-12-13 11:54:31"
+   "updated": "2026-12-13 12:09:52",
+   "video": "Tetangga_Ep006_JEMURAN_LINTAS_BATAS.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-006"
   }
  }
 }
