@@ -29,6 +29,16 @@
    "barang": "Tali Tambang",
    "status": "dipinjam",
    "sejak": 6
+  },
+  {
+   "barang": "Carport",
+   "status": "dipinjam",
+   "sejak": 7
+  },
+  {
+   "barang": "Kap Mobil",
+   "status": "dipinjam",
+   "sejak": 7
   }
  ]
 }
