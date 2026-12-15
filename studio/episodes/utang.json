@@ -39,6 +39,11 @@
    "barang": "Kap Mobil",
    "status": "dipinjam",
    "sejak": 7
+  },
+  {
+   "barang": "Spion Mobil",
+   "status": "dipinjam",
+   "sejak": 8
   }
  ]
 }

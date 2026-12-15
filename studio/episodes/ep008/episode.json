@@ -1,0 +1,356 @@
+{
+ "ep": 8,
+ "title": "KOLOR DI SPION",
+ "topic": "",
+ "shots": [
+  {
+   "key": "jawab_cliffhan",
+   "text": "Mobil gue beneran ngalah kehujanan semalaman, sementara carport gue resmi jadi lapak jemuran Pak Agus.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "pan",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MENGALAH DEMI TETANGGA",
+   "bubbles": [],
+   "badge": "Jemuran Lintas Batas · Part 3"
+  },
+  {
+   "key": "spion_kolor",
+   "text": "Pas pagi gue cek, spion mobil malah dicantolin lima kolor ungu polkadot basah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "mobil",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 5.0
+    },
+    {
+     "type": "zoom",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SPION MULTIFUNGSI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Biar cepet kena angin, Bud!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "omelan_rani",
+   "text": "Rani langsung nyemprot dari meja makan, ngancem gue tidur di luar bareng jemuran.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "Cicilan Ke-12"
+   },
+   "focus": "meja_makan",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 4.0,
+     "text": "Budi, 32 tahun, kalah wibawa sama daster"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "tidur",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ANCAMAN DARI DAPUR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Kamu tidur di luar aja!",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "batin_meledak",
+   "text": "Batin gue pengen ngamuk, tapi pas Pak Agus noleh, bibir gue malah otomatis senyum ramah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ketawa",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SENYUM PALSU BUDI",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Jemurannya wangi ya, Pak...",
+     "at": 12.0
+    },
+    {
+     "who": "orang",
+     "text": "Namanya juga tetangga, Bud!",
+     "at": 14.0
+    }
+   ]
+  },
+  {
+   "key": "rekap_derita",
+   "text": "Carport diserobot, kasur di kap mobil, sekarang spion dijadiin gantungan jemuran tanpa izin.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "static",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [],
+   "events": [
+    {
+     "type": "kesal",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "DAFTAR PENJAJAHAN",
+   "papan_utang": true,
+   "bubbles": []
+  },
+  {
+   "key": "rencana_licik",
+   "text": "Pas lagi termenung lesu, tiba-tiba satu ide licik meletup di kepala gue.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "Cicilan Ke-12"
+   },
+   "focus": "orang",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "mikir",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MELETUPKAN IDE",
+   "bubbles": []
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Pak Agus belum tau kejutan wangi apa yang bakal nyambut jemurannya besok.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "Cicilan Ke-12"
+   },
+   "focus": "jendela",
+   "motion": "pull",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KEJUTAN WANGI",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Spion mobil gue resmi jadi jemuran kolor Pak Agus 😭 #tetanggakokgitusih #tetangga #relate #komedi",
+  "instagram": "Niatnya sabar, tapi spion mobil digantungin kolor basah itu udah kelewatan! Kira-kira Budi mau bikin rencana apa nih buat bales Pak Agus? Tulis tebakan kamu di kolom komentar! #tetanggakokgitusih #tetanggamuka_tembok #animasikomedi",
+  "youtube_title": "Spion Mobil Jadi Jemuran Kolor Tetangga! #shorts",
+  "youtube_description": "Kesabaran Budi akhirnya habis setelah Pak Agus gantung kolor di spion mobilnya. Saksikan rencana balasan tak terduga Budi! #tetanggakokgitusih #shorts #animasiindonesia"
+ },
+ "thumbnail": {
+  "shot": "spion_kolor",
+  "title": "SPION MOBIL|JADI GANTUNGAN|KOLOR AGUS!",
+  "hl": 3,
+  "sub": "Part 3"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Jemuran Lintas Batas",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Rencana licik apa yang disiapin Budi?",
+  "part": 3,
+  "total": 4
+ },
+ "note": "Carport dijajah jemuran, sekarang spion mobil Budi jadi gantungan kolor Pak Agus",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 4 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Tali Tambang",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Carport",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Kap Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Spion Mobil",
+   "status": "baru"
+  }
+ ]
+}
