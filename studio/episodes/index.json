@@ -71,12 +71,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-007"
   },
   "8": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "KOLOR DI SPION",
    "arc": "Jemuran Lintas Batas",
    "part": 3,
-   "updated": "2026-12-15 12:10:49"
+   "updated": "2026-12-15 12:26:55",
+   "video": "Tetangga_Ep008_KOLOR_DI_SPION.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-008"
   }
  }
 }
