@@ -1,0 +1,401 @@
+{
+ "ep": 9,
+ "title": "AROMA TERASI PEMBALASAN",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Subuh-subuh gue udah siapin panggangan arang plus sekilo terasi udang tepat di depan jemuran Pak Agus.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "ding",
+    "api"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 4.0
+    },
+    {
+     "type": "zoom",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "AROMA TERAPI SUBUH",
+   "bubbles": [],
+   "badge": "Jemuran Lintas Batas · Part 4"
+  },
+  {
+   "key": "eksekusi",
+   "text": "Begitu asap pekat beraroma terasi peda mengepul, kipas angin industri Rani langsung bekerja menyembur maksimal.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "mobil",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "angin",
+    "whoosh"
+   ],
+   "events": [
+    {
+     "type": "ketawa",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "selebrasi",
+    "where": null
+   },
+   "dimas": {
+    "action": "ngakak",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "BLOWER JURUS MAUT",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Sikat terus, Mas!",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "kena_sasaran",
+   "text": "Asap harum nusantara ini sukses meresap sempurna ke daster, kasur kapuk, sampai lima kolor polkadot Pak Agus.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "travel",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "focus2": "carport",
+   "travel_at": 7.0,
+   "events": [
+    {
+     "type": "freeze",
+     "at": 5.0,
+     "text": "Budi, master terapi aroma terasi komplek"
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "menunjuk",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "WANGI SAMBAL TERASI",
+   "bubbles": []
+  },
+  {
+   "key": "histeris",
+   "text": "Bu Tini mendadak histeris keluar rumah sambil mencium aroma jemurannya yang mendadak berubah wangi terasi bakar.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "alarm"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 2.0
+    },
+    {
+     "type": "zoom",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bu_tini",
+    "count": 1,
+    "action": "panik",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "BU TINI HISTERIS",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Astagfirullah, cucian bau sambel!",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "key": "evakuasi",
+   "text": "Pak Agus kelabakan gotong kasur dan jemuran balik ke rumahnya sendiri sambil batuk-batuk menahan bau menyengat.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "pan",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "langkah"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "lari",
+    "where": null
+   },
+   "dimas": {
+    "action": "ngelap_keringat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "EVAKUASI JEMURAN DARURAT",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Uhuk! Ini bau apa sih?!",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "senyum_budi",
+   "text": "Pas Pak Agus noleh mau protes, bibir gue langsung reflek melempar senyuman paling ramah tanpa dosa.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SENJATA MAKAN TUAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Namanya juga tetangga, Pak!",
+     "at": 11.0
+    },
+    {
+     "who": "orang",
+     "text": "Asem lu, Bud!",
+     "at": 13.0
+    }
+   ]
+  },
+  {
+   "key": "twist_penutup",
+   "text": "Akhirnya carport gue merdeka seutuhnya, tapi sorenya Pak RT datang bawa kabar rencana tenda hajatan warga.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "pull",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 10.0
+    },
+    {
+     "type": "krik",
+     "at": 13.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_rt",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "CARPORT MERDEKA SESAAT",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Budi, buat panggung dangdut ya?",
+     "at": 12.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Obat jemuran serakah: terapi aroma terasi bakar! Puas banget liatnya wkwk #tetanggakokgitusih #tetangga #komedi #relate",
+  "instagram": "Pak Agus kena batunya sendiri! Kasur dan lima kolor polkadot resmi beraroma terasi peda. Menurut kalian Pak RT bakal dapet izin pasang tenda dangdut gak nih di carport Budi? Tulis di komen ya! #tetanggakokgitusih #animasiindonesia #drama",
+  "youtube_title": "Balas Dendam Terasi Buat Tetangga Serakah! #shorts",
+  "youtube_description": "Carport Budi akhirnya merdeka dari jemuran basah Pak Agus berkat kepulan asap terasi udang. Tapi ada cobaan baru dari Pak RT! #tetanggakokgitusih #animasi #komedi"
+ },
+ "thumbnail": {
+  "shot": "histeris",
+  "title": "JEMURAN|WANGI|TERASI!",
+  "hl": 3,
+  "sub": "Part 4 (tamat)"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Jemuran Lintas Batas",
+  "lawan": "Pak Agus",
+  "selesai": true,
+  "cliff": "",
+  "part": 4,
+  "total": 4
+ },
+ "note": "Budi membalas serobotan jemuran Pak Agus dengan asap panggangan terasi gurih",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "TAMAT!",
+  "cta": "ARC BERIKUTNYA? KOMEN!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Tali Tambang",
+   "status": "kembali"
+  },
+  {
+   "barang": "Carport",
+   "status": "kembali"
+  },
+  {
+   "barang": "Kap Mobil",
+   "status": "kembali"
+  },
+  {
+   "barang": "Spion Mobil",
+   "status": "kembali"
+  }
+ ]
+}

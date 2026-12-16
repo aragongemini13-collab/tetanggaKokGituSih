@@ -27,23 +27,27 @@
   },
   {
    "barang": "Tali Tambang",
-   "status": "dipinjam",
-   "sejak": 6
+   "status": "kembali",
+   "sejak": 6,
+   "ep": 9
   },
   {
    "barang": "Carport",
-   "status": "dipinjam",
-   "sejak": 7
+   "status": "kembali",
+   "sejak": 7,
+   "ep": 9
   },
   {
    "barang": "Kap Mobil",
-   "status": "dipinjam",
-   "sejak": 7
+   "status": "kembali",
+   "sejak": 7,
+   "ep": 9
   },
   {
    "barang": "Spion Mobil",
-   "status": "dipinjam",
-   "sejak": 8
+   "status": "kembali",
+   "sejak": 8,
+   "ep": 9
   }
  ]
 }
