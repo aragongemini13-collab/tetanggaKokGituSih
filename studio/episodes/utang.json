@@ -48,6 +48,11 @@
    "status": "kembali",
    "sejak": 8,
    "ep": 9
+  },
+  {
+   "barang": "Colokan Listrik",
+   "status": "dipinjam",
+   "sejak": 10
   }
  ]
 }

@@ -1,0 +1,359 @@
+{
+ "ep": 10,
+ "title": "NUMPANG COLOK SEBENTAR",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Sore mendung begini, tiba-tiba listrik rumah gue jeglek tiga kali berturut-turut.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "sore",
+    "board": "Cicilan ke-14"
+   },
+   "focus": "pintu",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "boing",
+    "petir"
+   ],
+   "events": [
+    {
+     "type": "lampu_mati",
+     "at": 5.0
+    },
+    {
+     "type": "kaget",
+     "at": 7.0
+    },
+    {
+     "type": "zoom",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "METERAN JEGLEK TERUS",
+   "bubbles": [],
+   "badge": "Numpang Colokan Listrik · Part 1"
+  },
+  {
+   "key": "cek_kabel",
+   "text": "Pas gue cek saklar luar, ada kabel rol warna oranye nyelonong dari carport gue nyebrang ke rumah sebelah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 2.0
+    },
+    {
+     "type": "bingung",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KABEL MISTERIUS NYELONONG",
+   "bubbles": []
+  },
+  {
+   "key": "nongol",
+   "text": "Belum sempat gue cabut, Pak Agus sudah nongol di atas pagar sambil nyengir lebar tanpa dosa.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "kenalan": {
+    "nama": "PAK AGUS",
+    "peran": "tetangga serba numpang"
+   },
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MUNCUL DI PAGAR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Sore Bud! Numpang dikit ya!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "alasan",
+   "text": "Katanya cuma numpang colok sebentar buat kulkas, takut ikan asinnya basi kena banjir lokal.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "garuk_kepala",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "IKAN ASIN DARURAT",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Namanya juga tetangga, Bud!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "freeze_budi",
+   "text": "Gue udah mau nolak tegas, tapi muka memelas Pak Agus langsung bikin batin gue goyah seketika.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "luas",
+   "motion": "static",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 5.0,
+     "text": "Budi, 32 tahun, gagal tegas lagi"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "syukur",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PENYAKIT GAK ENAKAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Ya udah... bentar aja ya",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "daftar_utang",
+   "text": "Padahal daftar barang gue yang dipinjam dia dari tahun lalu aja belum ada hilalnya sama sekali.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pull",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "UTANG NUMPUK TERUS",
+   "papan_utang": true,
+   "bubbles": []
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Malamnya meteran gue muter kayak baling-baling helikopter, dan dari sebelah terdengar suara mesin las berdengung kencang.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "gerimis",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "mesin",
+    "alarm"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 11.0
+    },
+    {
+     "type": "zoom",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "BUNYI MENCURIGAKAN",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Katanya cuma numpang colok kulkas... #tetanggakokgitusih #pakagus #drama #tetangga #relate",
+  "instagram": "Niat hati mau nolong tetangga darurat kulkas basi, endingnya meteran muter kayak baling-baling. Kira-kira Pak Agus nyolok apaan tuh di sebelah? Coba tebak di komentar! #tetanggakokgitusih #dramakomplek #tetangga",
+  "youtube_title": "Pak Agus Numpang Colokan Listrik Budi! #shorts",
+  "youtube_description": "Maksud hati mau nolongin tetangga kena musibah banjir lokal, eh meteran listrik Budi malah muter gila-gilaan. Simak kelanjutannya! #tetanggakokgitusih #shorts #animasiindonesia"
+ },
+ "thumbnail": {
+  "shot": "nongol",
+  "title": "NUMPANG|COLOK|LISTRIK",
+  "hl": 2,
+  "sub": "Part 1"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Numpang Colokan Listrik",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Pak Agus nyolok alat apa?",
+  "part": 1,
+  "total": 4
+ },
+ "note": "Pak Agus numpang colokan listrik di carport Budi dengan alasan kulkas darurat",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 2 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Colokan Listrik",
+   "status": "baru"
+  }
+ ]
+}
