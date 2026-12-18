@@ -1,0 +1,367 @@
+{
+ "ep": 11,
+ "title": "LISTRIK GUE DIBORONG",
+ "topic": "",
+ "shots": [
+  {
+   "key": "las_listrik",
+   "text": "Pagi-pagi gue ngintip ke halaman sebelah, ternyata colokan gue bukan buat kulkas tapi mesin las teralis.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing",
+    "mesin"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 7.0
+    },
+    {
+     "type": "kaget",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KULKAS APA BENGKEL?",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Dikit lagi kelar kok, Bud!",
+     "at": 8.0
+    }
+   ],
+   "badge": "Numpang Colokan Listrik · Part 2"
+  },
+  {
+   "key": "rani_ngamuk",
+   "text": "Di dalam, Rani langsung melotot waktu lampu ruang tamu mendadak redup kayak wahana rumah hantu.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "Cicilan Mobil Ke-12"
+   },
+   "focus": "sofa",
+   "motion": "travel",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "ledakan"
+   ],
+   "focus2": "pintu",
+   "travel_at": 5.0,
+   "events": [
+    {
+     "type": "lampu_mati",
+     "at": 7.0
+    },
+    {
+     "type": "marah",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "LAMPU REDUP HOROR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Cabut sekarang atau aku cabut!",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "budi_berani",
+   "text": "Gue bulatkan tekad jalan ke pagar, kali ini gue harus berani bilang tidak tanpa kompromi.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "pull",
+   "label": "",
+   "mood": "harapan",
+   "sfx": [
+    "langkah"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "berhenti",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TEKAD BAJA BUDI",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Pak, kabelnya mau dicabut ya!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "disogok_bolu",
+   "text": "Tapi pas gue mangap, Pak Agus keburu nyodorin sepiring bolu yang dipanggang pake listrik rumah gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "static",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 4.0,
+     "text": "Budi, luluh cuma gara-gara bolu"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ketawa",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "JURUS BOLU HANGAT",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Cobain, anget dari oven nih!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "papan_utang_sh",
+   "text": "Batin gue menjerit histeris, daftar utang belum balik tapi mulut gue malah asyik ngunyah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 3.0
+    },
+    {
+     "type": "krik",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ngakak",
+    "where": null
+   },
+   "dimas": {
+    "action": "makan",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TAGIHAN MEMBENGKAK",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Enak sih... tapi Pak...",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "eskalasi_akhir",
+   "text": "Belum tuntas kaget gue, Bu Tini keluar rumah sambil nenteng kabel cabang lima dan mesin pengering.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "boing",
+    "petir"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 8.0
+    },
+    {
+     "type": "kaget",
+     "at": 13.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "keluarga_agus",
+    "count": 2,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TAMBAH ALAT BARU",
+   "bubbles": [
+    {
+     "who": "orang2",
+     "text": "Mendung Bud, numpang ngeringin ya!",
+     "at": 9.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Numpang kulkas jadi bengkel las + oven lapis legit! 😭⚡ #tetanggakokgitusih #tetangga #komedi #relate",
+  "instagram": "Niatnya mau tegas nolak, tapi disodorin bolu hangat yang dipanggang pake listrik sendiri. Kira-kira Budi bakal sanggup nyabut kabelnya gak nih? Tulis di komentar!",
+  "youtube_title": "Colokan Listrik Malah Jadi Pabrik Bolu #shorts",
+  "youtube_description": "Pak Agus makin ngelunjak, colokan darurat Budi malah dipake buat las dan oven kue. Tonton kelanjutannya di Tetangga Kok Gitu Sih! #tetanggakokgitusih #animasicomedy #shorts"
+ },
+ "thumbnail": {
+  "shot": "las_listrik",
+  "title": "COLOKAN|JADI|BENGKEL",
+  "hl": 3,
+  "sub": "Part 2"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Numpang Colokan Listrik",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Meteran listrik Budi bakal meledak?",
+  "part": 2,
+  "total": 4
+ },
+ "note": "Colokan darurat kulkas ternyata dipakai las teralis dan oven tetangga",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 3 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Colokan Listrik",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Oven & Las",
+   "status": "baru"
+  }
+ ]
+}

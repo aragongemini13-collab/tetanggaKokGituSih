@@ -53,6 +53,11 @@
    "barang": "Colokan Listrik",
    "status": "dipinjam",
    "sejak": 10
+  },
+  {
+   "barang": "Oven & Las",
+   "status": "dipinjam",
+   "sejak": 11
   }
  ]
 }
