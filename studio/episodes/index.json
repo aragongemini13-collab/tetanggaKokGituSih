@@ -101,12 +101,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-010"
   },
   "11": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "LISTRIK GUE DIBORONG",
    "arc": "Numpang Colokan Listrik",
    "part": 2,
-   "updated": "2026-12-18 11:22:00"
+   "updated": "2026-12-18 11:36:11",
+   "video": "Tetangga_Ep011_LISTRIK_GUE_DIBORONG.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-011"
   }
  }
 }
