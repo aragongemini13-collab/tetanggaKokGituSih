@@ -58,6 +58,11 @@
    "barang": "Oven & Las",
    "status": "dipinjam",
    "sejak": 11
+  },
+  {
+   "barang": "Mesin Pengering",
+   "status": "dipinjam",
+   "sejak": 12
   }
  ]
 }

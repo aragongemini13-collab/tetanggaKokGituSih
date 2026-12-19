@@ -1,0 +1,356 @@
+{
+ "ep": 12,
+ "title": "LISTRIK JEGLEK TETANGGA SENANG",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Meteran listrik gue gak meledak, tapi langsung mati total disertai jeritan alarm token yang meraung tanpa ampun.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "alarm",
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 7.0
+    },
+    {
+     "type": "zoom",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "keluarga_agus",
+    "count": 2,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "METERAN JEGLEK TOTAL",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Waduh, jeglek beneran!",
+     "at": 3.0
+    }
+   ],
+   "badge": "Numpang Colokan Listrik · Part 3"
+  },
+  {
+   "key": "bu_tini_aksi",
+   "text": "Di seberang pagar, Bu Tini santai menyalakan mesin pengering barengan sama setrika uap raksasa.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "pan",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "mesin"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bu_tini",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TAMBAH COLOKAN LAGI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Numpang bentar ya, Bud!",
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "key": "gaslight_agus",
+   "text": "Pak Agus nyengir sambil nyuruh gue buruan isi token seratus ribu biar cucian istrinya cepat kelar.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SURUH BELI TOKEN",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Isi token dulu gih, Bud!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "rani_marah",
+   "text": "Batin gue langsung mendidih, sementara Rani natap gue tajam seolah siap menggoreng gue hidup-hidup.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "Cicilan Mobil Ke-12"
+   },
+   "focus": "orang",
+   "motion": "drop",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 6.0,
+     "text": "Budi, 32 tahun, serba salah di rumah"
+    },
+    {
+     "type": "marah",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "garuk_kepala",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ISTRI MULAI MURKA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Kamu mau diem aja, Mas?",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "pura_pura_saba",
+   "text": "Mulut gue bilang iya dengan senyum manis, padahal otak gue lagi meracik rencana paling brilian.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "mendung",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SENYUM DULU YA",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Siap Pak, beres!",
+     "at": 3.0
+    },
+    {
+     "who": "orang",
+     "text": "Mantap tetangga idaman!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Tunggu aja Pak Agus, kabel rol kesayangan lu bakal dapet kejutan luar biasa malam ini.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "Cicilan Mobil Ke-12"
+   },
+   "focus": "orang",
+   "motion": "travel",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "whoosh"
+   ],
+   "focus2": "jendela",
+   "travel_at": 7.0,
+   "events": [
+    {
+     "type": "ide",
+     "at": 10.0
+    },
+    {
+     "type": "zoom",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "mikir",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PEMBALASAN DIMULAI",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Udah numpang colokan, disuruh beli token pula! #tetanggakokgitusih #komedi #relatekomplek #pakagus",
+  "instagram": "Pak Agus makin ngelunjak, giliran Bu Tini bawa mesin pengering ke colokan gue! Kira-kira Budi mau balas apa nih di part terakhir? Tulis tebakan kalian! #tetanggakokgitusih #animasireels #komediviral",
+  "youtube_title": "Disuruh Beli Token Buat Tetangga?! #shorts",
+  "youtube_description": "Listrik rumah jeglek, Pak Agus malah nyuruh Budi isi token biar cucian istrinya kelar. Pembalasan cerdik segera dimulai! #tetanggakokgitusih #shorts #animasilucu"
+ },
+ "thumbnail": {
+  "shot": "rani_marah",
+  "title": "MALAH DISURUH|BELI TOKEN|SENDIRI?!",
+  "hl": 2,
+  "sub": "Part 3"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Numpang Colokan Listrik",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Kejutan apa buat kabel Pak Agus?",
+  "part": 3,
+  "total": 4
+ },
+ "note": "Part 3: Bu Tini ikut colok pengering baju, token Budi menjerit habis",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 4 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Colokan Listrik",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Oven & Las",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mesin Pengering",
+   "status": "baru"
+  }
+ ]
+}
