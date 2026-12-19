@@ -111,12 +111,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-011"
   },
   "12": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "LISTRIK JEGLEK TETANGGA SENANG",
    "arc": "Numpang Colokan Listrik",
    "part": 3,
-   "updated": "2026-12-19 11:12:22"
+   "updated": "2026-12-19 11:27:54",
+   "video": "Tetangga_Ep012_LISTRIK_JEGLEK_TETANGGA_SENANG.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-012"
   }
  }
 }
