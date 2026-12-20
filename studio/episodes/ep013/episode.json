@@ -1,0 +1,393 @@
+{
+ "ep": 13,
+ "title": "COLOKAN MAKAN TUAN",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Begitu malam tiba, kabel oranye Pak Agus langsung gue cabut pelan-pelan dari carport gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "langkah"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "OPERASI CABUT KABEL",
+   "bubbles": [],
+   "badge": "Numpang Colokan Listrik · Part 4"
+  },
+  {
+   "key": "jebakan",
+   "text": "Ujung colokannya gue sambung kabel tambahan, lalu gue colok ke stopkontak teras Pak Agus sendiri.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "pan",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SENJATA MAKAN TUAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Silakan nikmati listrik sendiri ya!",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "pagi_panen",
+   "text": "Pagi harinya, Pak Agus girang bukan main sambil nyalain mesin las bareng setrika uap raksasa.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "mesin"
+   ],
+   "events": [
+    {
+     "type": "boing",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "keluarga_agus",
+    "count": 2,
+    "action": "selebrasi",
+    "where": null
+   },
+   "jam": "07.00",
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "GASPOL MUMPUNG GRATIS",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Tancap gas Bu, mumpung gratis!",
+     "at": 6.0
+    },
+    {
+     "who": "orang2",
+     "text": "Keringin semua sprei, Pak!",
+     "at": 12.0
+    }
+   ]
+  },
+  {
+   "key": "nonton_karma",
+   "text": "Daftar utang barang gue belum balik, tapi pagi ini hukum karma bekerja sangat sempurna.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "CICILAN MOBIL BULAN 5"
+   },
+   "focus": "jendela",
+   "motion": "static",
+   "label": "",
+   "mood": "hangat",
+   "sfx": [],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "tepuk_tangan",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MENIKMATI HUKUM KARMA",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Kopi hangat buat suami jenius.",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "jeglek_total",
+   "text": "Belum ada lima menit, alarm meteran rumah sebelah langsung meraung histeris disusul suara jeglek.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "alarm",
+    "ledakan"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 6.0
+    },
+    {
+     "type": "guncang",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "panik",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "METERAN MERONTA-RONTA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Loh kok token saya bunyi?!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "panik_massal",
+   "text": "Pak Agus keluar sambil melongo panik karena pulsa listrik tiga ratus ribunya habis seketika.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 4.0
+    },
+    {
+     "type": "keringat",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "mikir",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TIGA RATUS RIBU MELAYANG",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Bud, colokan lu kok nyedot!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "punchline",
+   "text": "Sambil nyeruput kopi hangat, gue cuma nyengir lebar. Namanya juga tetangga, harus saling ikhlas.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "travel",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "focus2": "pagar",
+   "travel_at": 7.0,
+   "events": [
+    {
+     "type": "freeze",
+     "at": 7.0,
+     "text": "Budi, pembalasan cerdas dan hemat daya"
+    },
+    {
+     "type": "tepuk",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SENYUM KEMENANGAN LEGAL",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Namanya juga tetangga, Pak!",
+     "at": 10.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Niat numpang listrik gratis malah boncos sendiri! Hukum karma komplek gak pernah salah alamat #tetanggakokgitusih #komedi #relate",
+  "instagram": "Pak Agus kira colokannya nyedot listrik Budi, padahal dicolok balik ke rumah sendiri! Coba tebak ekspresi Pak Agus pas tokennya abis di kolom komentar! #tetanggakokgitusih #animasi #komediindonesia",
+  "youtube_title": "Balas Dendam Colokan Listrik Pak Agus #shorts",
+  "youtube_description": "Akhir dari drama colokan kabel rol oranye Pak Agus yang bikin meteran jeglek. Trik balas dendam paling cerdas dan legal dari Budi! #tetanggakokgitusih #animasishorts #komedi"
+ },
+ "thumbnail": {
+  "shot": "punchline",
+  "title": "COLOKAN|SENJATA|MAKAN TUAN",
+  "hl": 3,
+  "sub": "Part 4 (tamat)"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Numpang Colokan Listrik",
+  "lawan": "Pak Agus",
+  "selesai": true,
+  "cliff": "",
+  "part": 4,
+  "total": 4
+ },
+ "note": "Budi membalikkan kabel colokan Pak Agus ke rumah Pak Agus sendiri hingga tokenny",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "TAMAT!",
+  "cta": "ARC BERIKUTNYA? KOMEN!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Colokan Listrik",
+   "status": "kembali"
+  },
+  {
+   "barang": "Oven & Las",
+   "status": "kembali"
+  },
+  {
+   "barang": "Mesin Pengering",
+   "status": "kembali"
+  }
+ ]
+}

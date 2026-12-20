@@ -51,18 +51,21 @@
   },
   {
    "barang": "Colokan Listrik",
-   "status": "dipinjam",
-   "sejak": 10
+   "status": "kembali",
+   "sejak": 10,
+   "ep": 13
   },
   {
    "barang": "Oven & Las",
-   "status": "dipinjam",
-   "sejak": 11
+   "status": "kembali",
+   "sejak": 11,
+   "ep": 13
   },
   {
    "barang": "Mesin Pengering",
-   "status": "dipinjam",
-   "sejak": 12
+   "status": "kembali",
+   "sejak": 12,
+   "ep": 13
   }
  ]
 }
