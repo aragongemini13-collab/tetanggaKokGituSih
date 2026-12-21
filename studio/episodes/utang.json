@@ -66,6 +66,11 @@
    "status": "kembali",
    "sejak": 12,
    "ep": 13
+  },
+  {
+   "barang": "Halaman Depan",
+   "status": "dipinjam",
+   "sejak": 14
   }
  ]
 }

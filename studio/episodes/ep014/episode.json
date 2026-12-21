@@ -1,0 +1,438 @@
+{
+ "ep": 14,
+ "title": "HAJATAN TANPA IZIN",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Baru bangun mau manasin mobil, eh halaman depan gue sudah penuh tumpukan kursi kayu.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 9.0
+    },
+    {
+     "type": "zoom",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "HALAMAN JADI GUDANG",
+   "bubbles": [],
+   "badge": "Tenda Syukuran · Part 1"
+  },
+  {
+   "key": "appearance",
+   "text": "Tiba-tiba Pak Agus muncul bawa tumpukan piring. Mukanya lempeng banget kayak nggak punya dosa.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "pan",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "jangkrik"
+   ],
+   "events": [
+    {
+     "type": "krik",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "kenalan": {
+    "nama": "PAK AGUS",
+    "peran": "sang kolektor barang tetangg"
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MUKA TEMBOK",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Pagi, Bud! Cerah ya?",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "key": "gaslight_1",
+   "text": "Katanya cuma numpang naruh barang sebentar karena rumah lagi dicat. Jurus andalannya mulai keluar.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "orbit",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "garuk_kepala",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ALASAN KLASIK",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Bentar aja kok, cuma numpang.",
+     "at": 5.0
+    },
+    {
+     "who": "dimas",
+     "text": "Tapi mobil saya kejepit, Pak.",
+     "at": 14
+    }
+   ]
+  },
+  {
+   "key": "rani_reaction",
+   "text": "Rani keluar dan melongo lihat carport kita penuh meja prasmanan dan dua karung kerupuk.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tawa"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ISTRI MELONGO",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas, kita mau jualan prasmanan?",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "gaslight_2",
+   "text": "Pas mau protes, Pak Agus langsung motong. Namanya juga tetangga, harus saling bantu, katanya.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "static",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SALING BANTU",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Masa pelit sama tetangga, Bud?",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "escalation",
+   "text": "Satu jam kemudian, truk datang bawa besi tenda. Halaman gue beneran disita total tanpa ampun.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "rise",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "mesin",
+    "klakson"
+   ],
+   "events": [
+    {
+     "type": "mobil_datang",
+     "at": 5.0
+    },
+    {
+     "type": "guncang",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "lari",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TENDA RAKSASA",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "LOH! KOK ADA TENDA?!",
+     "at": 14.0
+    }
+   ]
+  },
+  {
+   "key": "the_reveal",
+   "text": "Ternyata dia mau syukuran sunatan keponakannya di sini. Tanpa izin dan tanpa rasa bersalah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pan",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [],
+   "events": [
+    {
+     "type": "marah",
+     "at": 3.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SYUKURAN SUNATAN",
+     "sub": "",
+     "at": 5.0
+    }
+   ],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "selebrasi",
+    "where": null
+   },
+   "dimas": {
+    "action": "marah",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SUNATAN MASSAL?",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Meriah kan, Bud?",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Mobil gue terjebak tenda, dan tamu undangan mulai datang. Lu bayangin perasaan gue sekarang?",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 14,
+     "text": "Budi, 32 tahun, halamannya jadi gedung serba"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bapak_bapak",
+    "count": 3,
+    "action": "salaman",
+    "where": null
+   },
+   "dimas": {
+    "action": "ngelap_keringat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MOBIL TERJEBAK",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Halaman rumah gue mendadak jadi gedung kondangan! 😭 Emang Pak Agus nggak ada duanya. #tetanggakokgitusih #tetangga #relate #drama #komedi",
+  "instagram": "Niat manasin mobil, malah disuruh manasin opor. Halaman disita Pak Agus buat hajatan! Cek kelanjutannya di Part dua. Menurut kalian Budi harus gimana? #tetanggakokgitusih #hajatan",
+  "youtube_title": "Tetangga Bikin Tenda Hajatan di Rumah Gue! #shorts",
+  "youtube_description": "Pak Agus emang muka tembok. Masa bikin acara syukuran sunatan di halaman rumah orang tanpa izin? Mobil Budi sampai terjebak! #tetanggakokgitusih #shorts #animasi"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "HAJATAN|TANPA|IZIN",
+  "hl": 1,
+  "sub": "Part 1"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Tenda Syukuran",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Gimana cara Budi keluarin mobilnya?",
+  "part": 1,
+  "total": 4
+ },
+ "note": "Pak Agus menggunakan halaman rumah Budi untuk acara syukuran tanpa izin.",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 2 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Halaman Depan",
+   "status": "baru"
+  }
+ ]
+}
