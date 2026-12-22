@@ -141,12 +141,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-014"
   },
   "15": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "TENDA HAJATAN MENGUASAI CARPORT",
    "arc": "Tenda Syukuran",
    "part": 2,
-   "updated": "2026-12-22 11:33:36"
+   "updated": "2026-12-22 11:54:59",
+   "video": "Tetangga_Ep015_TENDA_HAJATAN_MENGUASAI_CARPORT.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-015"
   }
  }
 }
