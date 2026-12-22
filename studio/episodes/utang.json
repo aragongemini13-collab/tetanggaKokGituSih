@@ -51,8 +51,8 @@
   },
   {
    "barang": "Colokan Listrik",
-   "status": "kembali",
-   "sejak": 10,
+   "status": "dipinjam",
+   "sejak": 15,
    "ep": 13
   },
   {
@@ -70,7 +70,7 @@
   {
    "barang": "Halaman Depan",
    "status": "dipinjam",
-   "sejak": 14
+   "sejak": 15
   }
  ]
 }

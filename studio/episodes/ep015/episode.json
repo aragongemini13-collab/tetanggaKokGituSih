@@ -1,0 +1,343 @@
+{
+ "ep": 15,
+ "title": "TENDA HAJATAN MENGUASAI CARPORT",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Mau keluarin mobil gimana, tiang tenda hajatan Pak Agus sudah berdiri kokoh nutupin seluruh carport gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 3.0
+    },
+    {
+     "type": "krik",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "tone": "tegang",
+   "jam": "21.00",
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "CARPORT TERTUTUP TOTAL",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Tenang Bud, cuma semalem!",
+     "at": 10.0
+    }
+   ],
+   "badge": "Tenda Syukuran · Part 2"
+  },
+  {
+   "key": "sound_system",
+   "text": "Jam sembilan malam lewat tiga puluh, sound system dangdut hajatan mulai distel kencang banget.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "malam",
+    "board": "Kalender Cicilan"
+   },
+   "focus": "jendela",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "jam": "21.30",
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "JAM SEMBILAN MALAM",
+   "bubbles": []
+  },
+  {
+   "key": "protes_budi",
+   "text": "Pas gue coba nyamperin baik-baik, Pak Agus malah asyik ngunyah sate sambil melengos lempeng.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pan",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "jam": "22.15",
+   "dimas": {
+    "action": "bicara",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "TETANGGA LEWAT DULU",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Namanya juga pesta, Bud!",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "rani_murka",
+   "text": "Rani keluar bawa sapu dengan mata menyala. Gue langsung tahan sebelum terjadi perang antarkomplek.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "malam",
+    "board": "Kalender Cicilan"
+   },
+   "focus": "orang",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "marah",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "jam": "22.45",
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "ISTRI MULAI MURKA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Biar aku labrak aja!",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "listrik_jepret",
+   "text": "Jam sebelas lewat lima belas, tiba-tiba meteran listrik rumah gue jepret. Kabel sound system dicolok ke teras gue!",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 8.0
+    },
+    {
+     "type": "zoom",
+     "at": 16.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "garuk_kepala",
+    "where": null
+   },
+   "jam": "23.15",
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "MATI LAMPU DADAKAN",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Pak! Colokan siapa ini?!",
+     "at": 15.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Besok pagi gue harus ngantor jam tujuh, tapi carport terkunci total dan listrik padam. Gimana cara gue tidur malam ini?",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "malam",
+    "board": "Kalender Cicilan"
+   },
+   "focus": "sofa",
+   "motion": "static",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "jangkrik"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 15.0,
+     "text": "Budi, 32 tahun, terancam bolos kerja"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "tidur",
+    "where": null
+   },
+   "jam": "23.45",
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "BESOK PAGI KERJA",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Tenda hajatan nutup jalan, listrik dicolok sembarangan! 😭 #tetanggakokgitusih #tetangga #komedi #relate",
+  "instagram": "Malam makin larut, cobaan tetangga makin panas! Jam sebelas malam meteran listrik malah jepret gara-gara sound system hajatan.\n\nGimana nasib Budi besok pagi pas mau kerja?\n\nKomen di bawah!",
+  "youtube_title": "Tenda Hajatan Tetangga Nyita Carport! Part 2 #shorts",
+  "youtube_description": "Carport Budi tertutup total oleh tenda hajatan Pak Agus sampai listrik ikut jepret. #tetanggakokgitusih #shorts"
+ },
+ "thumbnail": {
+  "shot": "listrik_jepret",
+  "title": "TENDA|HAJATAN|NYITA CARPORT",
+  "hl": 3,
+  "sub": "Part 2"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Tenda Syukuran",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Gimana cara Budi tidur malam ini?",
+  "part": 2,
+  "total": 4
+ },
+ "note": "Part 2 Tenda Syukuran: Tenda Pak Agus menutup carport Budi total di malam hari",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 3 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Colokan Listrik",
+   "status": "baru"
+  },
+  {
+   "barang": "Halaman Depan",
+   "status": "baru"
+  }
+ ],
+ "format": "malam"
+}
