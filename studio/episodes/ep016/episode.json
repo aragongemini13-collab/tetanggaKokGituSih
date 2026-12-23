@@ -1,0 +1,347 @@
+{
+ "ep": 16,
+ "title": "CARPORT JADI DAPUR HAJATAN",
+ "topic": "",
+ "shots": [
+  {
+   "key": "jawab_cliffhan",
+   "text": "Boro-boro bisa tidur, gue semaleman keringatan gara-gara kipas angin mati barengan meteran jeglek.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "CICILAN TANGGAL 5"
+   },
+   "focus": "sofa",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "tidur",
+    "where": null
+   },
+   "dimas": {
+    "action": "ngelap_keringat",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "TIDUR MANDI KERINGAT",
+   "bubbles": [],
+   "badge": "Tenda Syukuran · Part 3"
+  },
+  {
+   "key": "dapur_hajatan",
+   "text": "Jam enam pagi gue keluar siap-siap ngantor, tapi carport gue malah disulap jadi dapur hajatan.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "pan",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 10.0
+    },
+    {
+     "type": "zoom",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bu_tini",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "CARPORT JADI DAPUR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Numpang goreng kerupuk ya!",
+     "at": 13.0
+    }
+   ]
+  },
+  {
+   "key": "bu_tini_nyinyi",
+   "text": "Bu Tini asyik numpang goreng kerupuk di depan pagar sambil nyuruh gue sabar.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bu_tini",
+    "count": 1,
+    "action": "menatap",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "MINYAK DI MANA-MANA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Sabar Bud, namanya rezeki!",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "tanya_mobil",
+   "text": "Gue tanya Pak Agus gimana nasib mobil gue yang kejebak tiang tenda.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "kesal",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "menunjuk",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "MOBIL TERSANDERA",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Pak, mobil saya kejepit...",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "key": "disuruh_angkot",
+   "text": "Dia enteng banget nyuruh gue naik angkot demi kelancaran silaturahmi warga komplek.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "static",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 5.0,
+     "text": "Budi, 32 tahun, disuruh naik angkot"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ngakak",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "NAIK ANGKOT AJA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Naik angkot sehat, Bud!",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "key": "bisikan_rani",
+   "text": "Rani nyamperin sambil melotot nunjuk kabel sound system yang masih nancep di rumah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pull",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "BISIKAN ISTRI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Cabut sekarang, Mas!",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "key": "senyum_balas_d",
+   "text": "Senyum licik gue langsung merekah, hajatan Pak Agus bakal dapat kejutan tanpa suara.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "CICILAN TANGGAL 5"
+   },
+   "focus": "pintu",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "whoosh"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "KEJUTAN SPESIAL",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Mobil disandera tenda, malah disuruh naik angkot! Tunggu pembalasan gue besok. #tetanggakokgitusih #tetangga #komedi #relate",
+  "instagram": "Carport disulap jadi dapur umum hajatan tetangga tanpa permisi. Budi udah gak tahan lagi! Kira-kira apa rencana Budi di part 4? Tebak di komentar! #tetanggakokgitusih #dramaTetangga",
+  "youtube_title": "Carport Disulap Jadi Dapur Hajatan Pak Agus! #shorts",
+  "youtube_description": "Niat mau ngantor pagi, carport Budi malah jadi tempat goreng kerupuk hajatan Pak Agus. Budi menyiapkan balasan pamungkas. #tetanggakokgitusih #animasi #komedi"
+ },
+ "thumbnail": {
+  "shot": "dapur_hajatan",
+  "title": "CARPORT|JADI DAPUR|HAJATAN",
+  "hl": 2,
+  "sub": "Part 3"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Tenda Syukuran",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Kejutan apa yang disiapkan Budi?",
+  "part": 3,
+  "total": 4
+ },
+ "note": "Part 3 Tenda Syukuran: Carport Budi disulap jadi dapur hajatan, mobil tersandera",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 4 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ }
+}
