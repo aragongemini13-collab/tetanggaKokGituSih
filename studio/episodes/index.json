@@ -161,12 +161,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-016"
   },
   "17": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "HAJATAN TANPA SUARA",
    "arc": "Tenda Syukuran",
    "part": 4,
-   "updated": "2026-12-24 17:28:42"
+   "updated": "2026-12-24 17:44:13",
+   "video": "Tetangga_Ep017_HAJATAN_TANPA_SUARA.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-017"
   }
  }
 }
