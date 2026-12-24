@@ -51,9 +51,9 @@
   },
   {
    "barang": "Colokan Listrik",
-   "status": "dipinjam",
+   "status": "kembali",
    "sejak": 15,
-   "ep": 13
+   "ep": 17
   },
   {
    "barang": "Oven & Las",
@@ -69,8 +69,9 @@
   },
   {
    "barang": "Halaman Depan",
-   "status": "dipinjam",
-   "sejak": 15
+   "status": "kembali",
+   "sejak": 15,
+   "ep": 17
   }
  ]
 }

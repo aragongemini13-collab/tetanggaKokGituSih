@@ -1,0 +1,403 @@
+{
+ "ep": 17,
+ "title": "HAJATAN TANPA SUARA",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Gue langsung cabut steker sound system raksasa itu, lalu gue pasang gembok di kotak colokan teras.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "CABUT COLOKAN ILEGAL",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Maaf ya, kuota habis!",
+     "at": 3.0
+    }
+   ],
+   "badge": "Tenda Syukuran · Part 4"
+  },
+  {
+   "key": "hening",
+   "text": "Pas Pak Agus naik panggung mau pidato sambutan, mic cuma ngeluarin suara desis angin pelan.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "orbit",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 7.0
+    },
+    {
+     "type": "krik",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "MIC TIBA-TIBA MATI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Tes, satu, dua... lho?",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "freeze_agus",
+   "text": "Dia nepuk-nepuk mikrofon sambil melotot panik ke arah kabel yang sudah kehilangan daya.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "static",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 4.0,
+     "text": "Pak Agus, biduan komplek gagal manggung"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "panik",
+    "where": null
+   },
+   "dimas": {
+    "action": "ngelap_keringat",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "BIDUAN GAGAL MANGGUNG",
+   "bubbles": []
+  },
+  {
+   "key": "panik_pagar",
+   "text": "Pak Agus langsung lari nyamperin pagar gue sambil teriak heboh minta listrik dinyalakan lagi.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 3.0
+    },
+    {
+     "type": "zoom",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "angkat_bahu",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "PROTES MINTA STRUM",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Bud! Dangdutnya mati, nyalain dong!",
+     "at": 8.0
+    },
+    {
+     "who": "dimas",
+     "text": "Daya rumah jeglek, Pak.",
+     "at": 11.0
+    }
+   ]
+  },
+  {
+   "key": "datang_rt",
+   "text": "Pak RT mendadak muncul di samping Rani sambil bawa meteran dan surat teguran resmi warga.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pan",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "whoosh"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_rt",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "PAK RT TURUN TANGAN",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Tiang tendanya geser sekarang, Gus!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "bongkar_tenda",
+   "text": "Nggak pakai nunggu lama, tiang tenda langsung digotong ramai-ramai keluar dari carport gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "keluarga_agus",
+    "count": 2,
+    "action": "panik",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepuk_tangan",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "GOTONG ROYONG DARURAT",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Awas kakinya keinjak!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "selesai",
+   "text": "Akhirnya mobil gue bisa meluncur bebas ke kantor, ninggalin Pak Agus yang melongo gigit jari.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "budi"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "klakson"
+   ],
+   "events": [
+    {
+     "type": "mobil_pergi",
+     "at": 5.0
+    },
+    {
+     "type": "kilau",
+     "at": 6.0
+    },
+    {
+     "type": "tepuk",
+     "at": 15
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "kemeja",
+    "muatan": "kardus"
+   },
+   "headline": "NGANTOR TANPA HAMBATAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Mari Pak Agus, duluan ya!",
+     "at": 8.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Makanya jangan asal nyerobot carport dan colokan orang ya Pak Agus! 🤫🚗⚡ #tetanggakokgitusih #komedirelate #dramakomplek #tetangga",
+  "instagram": "Hajatan dangdut hening seketika pas sumber listriknya lenyap! Pelajaran berharga buat Pak Agus. Kira-kira besok pinjam apa lagi ya? Tulis di komentar!",
+  "youtube_title": "Hajatan Pak Agus Senyap Seketika! #shorts",
+  "youtube_description": "Balasan cerdik Budi bikin hajatan Pak Agus sunyi senyap dan carport akhirnya bebas. Tonton sampai habis!"
+ },
+ "thumbnail": {
+  "shot": "hening",
+  "title": "HAJATAN|MENDADAK|BISU",
+  "hl": 3,
+  "sub": "Part 4 (tamat)"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Tenda Syukuran",
+  "lawan": "Pak Agus",
+  "selesai": true,
+  "cliff": "",
+  "part": 4,
+  "total": 4
+ },
+ "note": "Budi membalas penyerobotan carport dan colokan listrik dengan memutus arus sound",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "TAMAT!",
+  "cta": "ARC BERIKUTNYA? KOMEN!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Colokan Listrik",
+   "status": "kembali"
+  },
+  {
+   "barang": "Halaman Depan",
+   "status": "kembali"
+  }
+ ]
+}

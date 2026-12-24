@@ -1,0 +1,7 @@
+hook | Gue langsung cabut steker sound system raksasa itu, lalu gue pasang gembok di kotak colokan teras.
+hening | Pas Pak Agus naik panggung mau pidato sambutan, mic cuma ngeluarin suara desis angin pelan.
+freeze_agus | Dia nepuk-nepuk mikrofon sambil melotot panik ke arah kabel yang sudah kehilangan daya.
+panik_pagar | Pak Agus langsung lari nyamperin pagar gue sambil teriak heboh minta listrik dinyalakan lagi.
+datang_rt | Pak RT mendadak muncul di samping Rani sambil bawa meteran dan surat teguran resmi warga.
+bongkar_tenda | Nggak pakai nunggu lama, tiang tenda langsung digotong ramai-ramai keluar dari carport gue.
+selesai | Akhirnya mobil gue bisa meluncur bebas ke kantor, ninggalin Pak Agus yang melongo gigit jari.
