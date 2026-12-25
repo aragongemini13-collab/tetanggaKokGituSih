@@ -1,0 +1,362 @@
+{
+ "ep": 18,
+ "title": "SELANG AIR TETANGGA",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Minggu pagi yang tenang langsung bubar gara-gara suara desis kencang dari depan carport rumah gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing",
+    "air_deras"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 6.0
+    },
+    {
+     "type": "zoom",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "mengendap",
+    "where": null
+   },
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ADA SUARA MENCURIGAKAN",
+   "bubbles": [],
+   "badge": "Selang Air Tetangga · Part 1"
+  },
+  {
+   "key": "kenalan_agus",
+   "text": "Pak Agus dengan santai nyolok selang panjang ke keran air luar rumah gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "kenalan": {
+    "nama": "PAK AGUS",
+    "peran": "tetangga muka tembok"
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "COLOK TANPA PERMISI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Pinjam keran bentar ya!",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "key": "alasan_klasik",
+   "text": "Dia bilang cuma numpang nyiram dua pot bunga layu miliknya di sebelah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pan",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "garuk_kepala",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "CUMA DUA POT",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Dua pot doang kok!",
+     "at": 4.0
+    },
+    {
+     "who": "dimas",
+     "text": "Iya deh Pak...",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "eskalasi_sempr",
+   "text": "Tapi pas gue meleng semenit, seluruh jalan komplek udah basah kuyup disemprot sama dia.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "air_deras"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 5.0
+    },
+    {
+     "type": "tepuk",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "joget",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SATU KOMPLEK DIBASAHIN",
+   "bubbles": []
+  },
+  {
+   "key": "reaksi_istri",
+   "text": "Rani langsung melotot dari pintu, ngingetin tagihan air bulan lalu yang udah tembus ratusan ribu.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "Tagihan Air Lunas"
+   },
+   "focus": "pintu",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "alarm"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 5.0,
+     "text": "Budi, 32 tahun, lemah lawan tetangga"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TAGIHAN MEMBENGKAK",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas! Matiin kerannya sekarang!",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "key": "gaslighting",
+   "text": "Pas gue mau cabut selangnya, Pak Agus langsung pasang senyum paling manis andalannya.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kesal",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "JURUS ANDALAN KELUAR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Namanya juga tetangga, Bud!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Dan keran air gue pun mendesis kencang sampai sore hari.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "sore",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "travel",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "air_deras"
+   ],
+   "focus2": "teras",
+   "travel_at": 5.0,
+   "events": [
+    {
+     "type": "keringat",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "METERAN MUTAR CEPAT",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Katanya cuma nyiram dua pot, malah nyiram satu komplek! #tetanggakokgitusih #tetangga #komedi #relate",
+  "instagram": "Minggu pagi yang damai dirusak selang ajaib Pak Agus. Cuma dua pot tapi jalanan komplek jadi becek! Bakal diapain ya kerannya nanti? Tulis tebakan kamu di kolom komentar! #tetanggakokgitusih #tetangga #animasiindonesia",
+  "youtube_title": "Pak Agus Numpang Air Keran Sampai Sore #shorts",
+  "youtube_description": "Niatnya cuma pinjam air sebentar buat dua pot, ternyata Pak Agus malah cuci seluruh jalan komplek. Simak kelanjutannya di serial Tetangga Kok Gitu Sih! #tetanggakokgitusih #animasiseharihari #komedirelate"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "NUMPANG|KERAN|AIR",
+  "hl": 2,
+  "sub": "Part 1"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Selang Air Tetangga",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Meteran air Budi bakal meledak?",
+  "part": 1,
+  "total": 4
+ },
+ "note": "Pak Agus numpang selang air Budi dengan alasan cuma nyiram dua pot",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 2 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ }
+}

@@ -72,6 +72,11 @@
    "status": "kembali",
    "sejak": 15,
    "ep": 17
+  },
+  {
+   "barang": "Keran Air",
+   "status": "dipinjam",
+   "sejak": 18
   }
  ]
 }
