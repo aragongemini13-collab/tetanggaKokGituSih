@@ -171,12 +171,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-017"
   },
   "18": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "SELANG AIR TETANGGA",
    "arc": "Selang Air Tetangga",
    "part": 1,
-   "updated": "2026-12-25 17:28:24"
+   "updated": "2026-12-25 17:44:41",
+   "video": "Tetangga_Ep018_SELANG_AIR_TETANGGA.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-018"
   }
  }
 }
