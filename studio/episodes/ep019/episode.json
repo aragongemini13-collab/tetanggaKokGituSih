@@ -1,0 +1,378 @@
+{
+ "ep": 19,
+ "title": "CUCI KARPET BERJAMAAH",
+ "topic": "",
+ "shots": [
+  {
+   "key": "jawab_cliff",
+   "text": "Meteran air gue memang nggak meledak, tapi putarannya udah kayak baling-baling helikopter tempur.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "air_deras",
+    "alarm"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "METERAN AIR NGEBUT",
+   "bubbles": [],
+   "badge": "Selang Air Tetangga · Part 2"
+  },
+  {
+   "key": "eskalasi_karpe",
+   "text": "Pas gue lari keluar, Pak Agus bukan lagi nyiram pot bunga, tapi lagi nyikat tiga lembar karpet tebal!",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "pan",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "BUKAN NYIRAM BUNGA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mandiin karpet dulu, Bud!",
+     "at": 14.0
+    }
+   ]
+  },
+  {
+   "key": "papan_utang_sh",
+   "text": "Selang punya gue, tagihan air atas nama gue, tapi dia yang dapet pahala sedekah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "static",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "kesal",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SEDEKAH AIR ORANG",
+   "papan_utang": true,
+   "bubbles": []
+  },
+  {
+   "key": "hadang",
+   "text": "Gue coba putar keran buat matiin, tapi tangan Pak Agus langsung sigap nepuk pundak gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "stop",
+    "where": null
+   },
+   "dimas": {
+    "action": "berhenti",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "JANGAN PELIT DONG",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Eits, jangan pelit dong!",
+     "at": 12.0
+    }
+   ]
+  },
+  {
+   "key": "gaslight_freez",
+   "text": "Katanya, mumpung air PAM gue lagi kencang, rugi kalau nggak dibagi ke sesama tetangga.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 7.0,
+     "text": "Budi, 32 tahun, donatur air se-RT"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ketawa",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "DONATUR AIR SE-RT",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Namanya juga tetangga!",
+     "at": 13.0
+    }
+   ]
+  },
+  {
+   "key": "istri_ngamuk",
+   "text": "Rani melotot dari pintu sambil kibas-kibas tagihan air bulan lalu yang tembus empat ratus ribu.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "TAGIHAN AIR"
+   },
+   "focus": "pintu",
+   "motion": "drop",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "marah",
+     "at": 1.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "RANI MELEDAK",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas Budi, matiin kerannya!",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Belum sempat gue ngomong, Bu Tini datang sambil bawa tumpukan cucian baju sekecamatan.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "terik",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "pull",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "whoosh"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 3.0
+    },
+    {
+     "type": "zoom",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bu_tini",
+    "count": 1,
+    "action": "lari",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ROMBONGAN CUCIAN DATANG",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Numpang cuci sprei ya, Bud!",
+     "at": 8.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Niatnya nyiram pot bunga doang, sekarang malah jadi laundry komplek! #tetanggakokgitusih #tetangga #komedi #relate",
+  "instagram": "Kemarin izinnya cuma nyiram dua pot bunga layu. Pas Budi keluar rumah, jalanan udah kayak arena cuci karpet gratis! Kira-kira Budi berani matiin kerannya gak nih? Tulis di komentar! #tetanggakokgitusih #tetangga #animasiindonesia",
+  "youtube_title": "Pak Agus Buka Laundry Gratis Pake Air Budi! #shorts",
+  "youtube_description": "Meteran air Budi berputar kencang gara-gara Pak Agus malah cuci karpet sekampung. Ditambah Bu Tini bawa tumpukan cucian! #tetanggakokgitusih #animasikomedi #tetangga"
+ },
+ "thumbnail": {
+  "shot": "jawab_cliff",
+  "title": "CUCI KARPET|PAKAI AIR|TETANGGA?!",
+  "hl": 3,
+  "sub": "Part 2"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Selang Air Tetangga",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Bu Tini bawa sekampung cuci baju?",
+  "part": 2,
+  "total": 4
+ },
+ "note": "Pak Agus makin ngelunjak pakai keran Budi buat cuci karpet dan ajak Bu Tini",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 3 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Keran Air",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Selang Air",
+   "status": "baru"
+  }
+ ]
+}
