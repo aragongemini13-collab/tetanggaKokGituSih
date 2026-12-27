@@ -1,0 +1,317 @@
+{
+ "ep": 20,
+ "title": "SEDEKAH AIR COMPLIMENTARY",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Bu Tini ternyata bukan bawa cucian, melainkan sibuk ngetik pengumuman heboh di gawai miliknya.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "mesin_ketik"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bu_tini",
+    "count": 1,
+    "action": "main_hp",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "BU TINI MAIN GAWAI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Biar rame kita undang warga!",
+     "at": 8.0
+    }
+   ],
+   "badge": "Selang Air Tetangga · Part 3"
+  },
+  {
+   "key": "chat_grup",
+   "text": "Layar gawai gue langsung bergetar brutal membaca undangan cuci karpet massal di halaman rumah sendiri.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "CICILAN TANGGAL 5"
+   },
+   "focus": "sofa",
+   "motion": "static",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "alarm"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "main_hp",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "UNDANGAN CUCI MASSAL",
+   "hp": {
+    "dari": "Grup Komplek",
+    "mode": "chat",
+    "pesan": "Cuci karpet gratis di rumah Budi!",
+    "balas": "Lho kok gitu bu?",
+    "pesan2": ""
+   },
+   "bubbles": []
+  },
+  {
+   "key": "mpok_atun_otw",
+   "text": "Mpok Atun gerak cepat membalas pesan sambil pamer tumpukan selimut tebal yang siap dibasahi.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "CICILAN TANGGAL 5"
+   },
+   "focus": "sofa",
+   "motion": "static",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "main_hp",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MPOK ATUN MELUNCUR",
+   "hp": {
+    "dari": "Mpok Atun",
+    "mode": "chat",
+    "pesan": "Otw bawa selimut tebal empat biji!",
+    "balas": "Tolong jangan bu...",
+    "pesan2": ""
+   },
+   "bubbles": []
+  },
+  {
+   "key": "gaslight_chat",
+   "text": "Pak Agus dengan bangganya menegaskan kalau gue ikhlas sedekah air demi kerukunan seluruh warga komplek.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "CICILAN TANGGAL 5"
+   },
+   "focus": "sofa",
+   "motion": "static",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 7.0,
+     "text": "Budi, 32 tahun, sponsor PAM komplek"
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "main_hp",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SEDEKAH AIR BERKAH",
+   "hp": {
+    "dari": "Pak Agus",
+    "mode": "chat",
+    "pesan": "Namanya tetangga harus sedekah air!",
+    "balas": "Iya pak terserah...",
+    "pesan2": ""
+   },
+   "bubbles": []
+  },
+  {
+   "key": "rani_murka",
+   "text": "Rani melotot tajam dari meja makan sambil menunjuk angka merah di kalender cicilan tanggal lima.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "CICILAN TANGGAL 5"
+   },
+   "focus": "meja_makan",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 1.0
+    },
+    {
+     "type": "marah",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "CICILAN TANGGAL LIMA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Tagihan air siapa yang bayar?!",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "key": "ide_licik",
+   "text": "Batin gue yang mendidih mendadak dingin berganti senyum licik saat menatap kunci stop keran meteran.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "CICILAN TANGGAL 5"
+   },
+   "focus": "pintu",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KUNCI STOP KRAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Trik bagus, Pak Agus...",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Besok pagi, mereka bakal tahu rasanya berselimut busa sabun tanpa setetes pun air yang mengalir.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "CICILAN TANGGAL 5"
+   },
+   "focus": "jendela",
+   "motion": "drop",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "JEBAKAN BUSA SABUN",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Enak bener bikin cuci karpet gratis pake keran orang lain! #tetanggakokgitusih #tetangga #komedi #dramaibuibu",
+  "instagram": "Bu Tini malah ngundang satu komplek buat cuci karpet di rumah Budi! Kira-kira apa rencana balasan Budi besok? Tulis di komentar! #tetanggakokgitusih #animasiindonesia #cerita",
+  "youtube_title": "Tetangga Bikin Cuci Karpet Gratis Pake Air Gue! #shorts",
+  "youtube_description": "Bu Tini posting di grup komplek ajak warga nyuci karpet pake air rumah Budi. Budi mulai siapkan balasan cerdik! #tetanggakokgitusih #animasi #komedi"
+ },
+ "thumbnail": {
+  "shot": "rani_murka",
+  "title": "CUCI KARPET|MASSAL DI|RUMAH GUE?!",
+  "hl": 3,
+  "sub": "Part 3"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Selang Air Tetangga",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Bagaimana cara Budi membalas besok?",
+  "part": 3,
+  "total": 4
+ },
+ "note": "Bu Tini menyebarkan info cuci karpet gratis di grup WA komplek",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 4 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "format": "grup_wa"
+}
