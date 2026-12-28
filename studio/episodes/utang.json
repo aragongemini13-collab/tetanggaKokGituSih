@@ -75,13 +75,15 @@
   },
   {
    "barang": "Keran Air",
-   "status": "dipinjam",
-   "sejak": 18
+   "status": "kembali",
+   "sejak": 18,
+   "ep": 21
   },
   {
    "barang": "Selang Air",
-   "status": "dipinjam",
-   "sejak": 19
+   "status": "kembali",
+   "sejak": 19,
+   "ep": 21
   }
  ]
 }

@@ -1,0 +1,370 @@
+{
+ "ep": 21,
+ "title": "AIR SEDEKAH KERING KERONTANG",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Subuh buta gue sudah pasang gembok rantai baja di stop keran meteran air.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "STOP KERAN DIGEMBOK",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Aman terkendali!",
+     "at": 11.0
+    }
+   ],
+   "badge": "Selang Air Tetangga · Part 4"
+  },
+  {
+   "key": "antrean_warga",
+   "text": "Pagi-pagi rombongan Pak Agus dan Mpok Atun sudah antre bawa tumpukan karpet segunung.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "pan",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "sorak",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PASUKAN CUCI KARPET",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Ayo serbu air gratis!",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "keran_mati",
+   "text": "Begitu Pak Agus putar keran gue kencang-kencang, yang keluar cuma desis angin kosong.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "angin",
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 7.0
+    },
+    {
+     "type": "krik",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "panik",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ANGIN DOANG KELUAR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Loh, kok airnya macet?!",
+     "at": 11.0
+    }
+   ]
+  },
+  {
+   "key": "budi_akting",
+   "text": "Gue pasang wajah super prihatin sambil bilang air PAM komplek lagi mati serentak.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 4.0,
+     "text": "Budi, master akting demi penghematan"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "angkat_bahu",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PAM LAGI GANGGUAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Waduh, dari pusatnya mati, Pak!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "warga_bubar",
+   "text": "Mpok Atun ngedumel kesal dan menyuruh Pak Agus gotong balik semua karpet basah ke rumahnya.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 9.0
+    },
+    {
+     "type": "tepuk",
+     "at": 13.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KORBAN SALAH SASARAN",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Agus tukang PHP warga!",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "key": "kemenangan",
+   "text": "Rani langsung ngacungin dua jempol dari jendela sambil nyeduh kopi hangat kemenangan.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "Cicilan Tgl 5 Lunas"
+   },
+   "focus": "jendela",
+   "motion": "push",
+   "label": "",
+   "mood": "hangat",
+   "sfx": [
+    "ding"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SUDUT KEMENANGAN",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Pinter juga lu, Mas!",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "twist_penutup",
+   "text": "Selang air akhirnya balik, tapi sekarang mata Pak Agus mulai jelalatan nengok antena televisi gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "travel",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "focus2": "jendela",
+   "travel_at": 11.0,
+   "events": [
+    {
+     "type": "kaget",
+     "at": 11.0
+    },
+    {
+     "type": "zoom",
+     "at": 14.0
+    },
+    {
+     "type": "tepuk",
+     "at": 15
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menatap",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "LIRIK ANTENA BARU",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Sinyal TV situ jernih ya...",
+     "at": 14.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Mau sedekah pakai air orang? Gembok solusinya! #tetanggakokgitusih #animasitiktok #komedi #relate",
+  "instagram": "Pak Agus mau sedekah tapi modal keran air tetangga. Sekali digembok langsung bubar pasukannya! Siapa tetangga kalian yang hobi numpang? Tulis di bawah! #tetanggakokgitusih #animasikartun",
+  "youtube_title": "Balas Dendam Keran Air Pak Agus Kena Batunya #shorts",
+  "youtube_description": "Cuci karpet massal batal gara-gara stop keran digembok Budi. Tonton keseruan warga komplek! #tetanggakokgitusih #animasi #komedi"
+ },
+ "thumbnail": {
+  "shot": "antrean_warga",
+  "title": "KERAN DIGEMBOK|PAK AGUS|KICEP",
+  "hl": 3,
+  "sub": "Part 4 (tamat)"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Selang Air Tetangga",
+  "lawan": "Pak Agus",
+  "selesai": true,
+  "cliff": "",
+  "part": 4,
+  "total": 4
+ },
+ "note": "Budi menggembok stop keran meteran sehingga rencana cuci karpet massal Pak Agus ",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "TAMAT!",
+  "cta": "ARC BERIKUTNYA? KOMEN!"
+ }
+}
