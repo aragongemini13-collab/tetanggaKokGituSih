@@ -201,12 +201,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-020"
   },
   "21": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "AIR SEDEKAH KERING KERONTANG",
    "arc": "Selang Air Tetangga",
    "part": 4,
-   "updated": "2026-12-28 21:11:54"
+   "updated": "2026-12-28 21:26:33",
+   "video": "Tetangga_Ep021_AIR_SEDEKAH_KERING_KERONTANG.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-021"
   }
  }
 }
