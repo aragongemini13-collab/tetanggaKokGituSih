@@ -1,0 +1,403 @@
+{
+ "ep": 22,
+ "title": "TITIP RUMAH AKHIR TAHUN",
+ "topic": "",
+ "shots": [
+  {
+   "key": "koper_hilang",
+   "text": "Baru mau santai menikmati cuti akhir tahun, koper kesayangan gue mendadak meluncur keluar dari gudang.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 8.0
+    },
+    {
+     "type": "zoom",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KOPER GUE MELUNCUR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Pinjam kopernya ya, Bud!",
+     "at": 10.0
+    }
+   ],
+   "badge": "Titip Rumah Liburan · Part 1"
+  },
+  {
+   "key": "stiker_koper",
+   "text": "Pak Agus nongol sambil nyengir, koper gue udah ditempeli stiker nama dia sendiri.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "orbit",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "ketawa",
+    "where": null
+   },
+   "kenalan": {
+    "nama": "PAK AGUS",
+    "peran": "tetangga muka tembok"
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SUDAH PINDAH KEPEMILIKAN",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Biar koper kita gak ketuker!",
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "key": "gaslight",
+   "text": "Gue mau protes, tapi jurus saktinya langsung meluncur lebih cepat dari sambaran kilat.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [],
+   "events": [
+    {
+     "type": "kesal",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "garuk_kepala",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "JURUS ANDALAN KELUAR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Namanya tetangga, harus kompak!",
+     "at": 5.0
+    },
+    {
+     "who": "dimas",
+     "text": "Iya deh, Pak...",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "segepok_kunci",
+   "text": "Bukannya pamit biasa, dia malah nyodorin segepok kunci yang beratnya kayak barbel.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pan",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "klakson"
+   ],
+   "events": [
+    {
+     "type": "jatuh",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SEGEPOK KUNCI MISTERIUS",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Tolong jagain rumah ya, Bud!",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "daftar_tugas",
+   "text": "Batin gue langsung remuk pas Pak Agus mulai membacakan daftar tugas lima halaman.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "static",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 8.0,
+     "text": "Budi, 32 tahun, satpam dadakan"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TUGAS NEGARA DIBACAKAN",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Siram kaktus tiap tiga jam!",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "rani_melotot",
+   "text": "Rani keluar dan langsung melongo menatap teras kami yang mendadak penuh sangkar burung.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pull",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TERAS JADI KANDANG",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas Budi ngapain lagi sih?",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Dan burung beo Pak Agus mendadak teriak kencang menagih jatah makan siang.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 7.0
+    },
+    {
+     "type": "tepuk",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "marah",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "BURUNG IKUTAN NUNTUT",
+   "bubbles": [
+    {
+     "who": "semua",
+     "text": "Budi! Makan! Budi!",
+     "at": 5.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Niatnya libur cuti, malah jadi satpam kebun binatang tetangga... #tetanggakokgitusih #tetangga #relate #animasiindonesia",
+  "instagram": "Pak Agus liburan akhir tahun, tapi ninggalin tugas lima halaman buat Budi. Ada yang punya tetangga model begini? Tulis di komentar!",
+  "youtube_title": "Pak Agus Liburan, Budi Jadi Satpam #shorts",
+  "youtube_description": "Cuti akhir tahun Budi buyar gara-gara Pak Agus nitip seisi rumahnya. Tonton kelanjutannya di Tetangga Kok Gitu Sih! #tetanggakokgitusih #animasikomedi #shorts"
+ },
+ "thumbnail": {
+  "shot": "koper_hilang",
+  "title": "KOPER DIPINJAM|TITIP RUMAH|SEKALIAN",
+  "hl": 2,
+  "sub": "Part 1"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Titip Rumah Liburan",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Kuatkah Budi jadi satpam dadakan?",
+  "part": 1,
+  "total": 4
+ },
+ "note": "Pak Agus liburan akhir tahun, koper Budi dipinjam dan rumahnya dititipkan ke Bud",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 2 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Koper Jumbo",
+   "status": "baru"
+  }
+ ]
+}

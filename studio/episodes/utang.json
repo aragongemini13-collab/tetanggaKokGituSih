@@ -84,6 +84,11 @@
    "status": "kembali",
    "sejak": 19,
    "ep": 21
+  },
+  {
+   "barang": "Koper Jumbo",
+   "status": "dipinjam",
+   "sejak": 22
   }
  ]
 }
