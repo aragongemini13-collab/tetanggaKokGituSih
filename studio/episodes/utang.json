@@ -89,6 +89,11 @@
    "barang": "Koper Jumbo",
    "status": "dipinjam",
    "sejak": 22
+  },
+  {
+   "barang": "Freezer Kulkas",
+   "status": "dipinjam",
+   "sejak": 23
   }
  ]
 }

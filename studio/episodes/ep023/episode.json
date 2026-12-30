@@ -1,0 +1,350 @@
+{
+ "ep": 23,
+ "title": "TITIP RUMAH LIBURAN",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Subuh buta beo Pak Agus sudah jerit-jerit memanggil nama gue. Kepala gue langsung berdengung kencang.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "burung",
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 6.0
+    },
+    {
+     "type": "zoom",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "sarung",
+    "muatan": "kardus"
+   },
+   "headline": "ALARM BURUNG TETANGGA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Budi! Makan! Budi!",
+     "at": 6.0
+    }
+   ],
+   "badge": "Titip Rumah Liburan · Part 2"
+  },
+  {
+   "key": "masuk_rumah",
+   "text": "Gue ke rumah sebelah bawa segepok kunci berisik. Pas pintu dibuka, aromanya luar biasa menguji nyali.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "travel",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "krik"
+   ],
+   "focus2": "teras",
+   "travel_at": 7.0,
+   "events": [
+    {
+     "type": "keringat",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "ngelap_keringat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "AROMA MISTERIUS",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Bau apa ini astaga...",
+     "at": 11.0
+    }
+   ]
+  },
+  {
+   "key": "freezer_mati",
+   "text": "Listriknya jepret dan freezer Pak Agus mulai banjir. Tiba-tiba ponsel gue berdering kencang dari pantai.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "TITIP RUMAH"
+   },
+   "focus": "pintu",
+   "motion": "orbit",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "alarm"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "main_hp",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "LISTRIK JEPRET TOTAL",
+   "hp": {
+    "dari": "Bu Tini",
+    "mode": "chat",
+    "pesan": "Mas Budi tolong freezer saya mati ya",
+    "balas": "Iya bu ini becek",
+    "pesan2": ""
+   },
+   "bubbles": []
+  },
+  {
+   "key": "suruh_pindah",
+   "text": "Dia nyuruh gue mindahin sekoper daging beku ke kulkas rumah gue. Batin gue menangis kencang.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "TITIP RUMAH"
+   },
+   "focus": "meja_makan",
+   "motion": "pull",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 11.0,
+     "text": "Budi, 32 tahun, freezer jadi penampungan"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "bu_tini",
+    "count": 1,
+    "action": "nangis",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "FREEZER NUMPANG SEBELAH",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Titip kulkas Mas Budi ya!",
+     "at": 3.0
+    },
+    {
+     "who": "dimas",
+     "text": "Siap Bu Tini...",
+     "at": 12.0
+    }
+   ]
+  },
+  {
+   "key": "rani_murka",
+   "text": "Rani melotot pas dapur kami diserbu bau amis daging Pak Agus. Aura rumah langsung sedingin kutub.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "pagi",
+    "board": "TITIP RUMAH"
+   },
+   "focus": "sofa",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "marah",
+     "at": 1.0
+    },
+    {
+     "type": "melongo",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "DAPUR JADI AMIS",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Mas! Kulkas kita bau!",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Belum selesai, pagar digedor kurir paket bayar di tempat tiga ratus ribu rupiah. Sanggupkah tabungan gue bertahan?",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "pan",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "klakson"
+   ],
+   "events": [
+    {
+     "type": "gedor",
+     "at": 3.0
+    },
+    {
+     "type": "kaget",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "kurir",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PAKET COD NYASAR",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Paket COD Pak Agus!",
+     "at": 4.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Niatnya libur akhir tahun malah jadi kuli panggul daging tetangga! 😭 #tetanggakokgitusih #komedi #relatekomplek #animasiindonesia",
+  "instagram": "Pak Agus liburan ke pantai, Budi yang nanggung beceknya kulkas dan tagihan COD. Ada yang punya tetangga titipannya se-ekstrem ini? Tulis di komentar!",
+  "youtube_title": "Ditinggal Liburan, Kulkas Tetangga Jebol! #shorts",
+  "youtube_description": "Cuti akhir tahun Budi berubah jadi bencana saat kulkas Pak Agus mati dan dagingnya dititip ke kulkas Budi. Simak kelanjutannya! #tetanggakokgitusih #animasilucu #drama"
+ },
+ "thumbnail": {
+  "shot": "rani_murka",
+  "title": "KULKAS GUE|JADI KORBAN|PAK AGUS",
+  "hl": 2,
+  "sub": "Part 2"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Titip Rumah Liburan",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Sanggupkah dompet Budi menalangi paket?",
+  "part": 2,
+  "total": 4
+ },
+ "note": "Part 2: Budi kerepotan mengurus rumah Pak Agus, dari kulkas mati sampai paket CO",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 3 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Koper Jumbo",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Freezer Kulkas",
+   "status": "baru"
+  }
+ ]
+}
