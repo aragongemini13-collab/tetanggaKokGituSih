@@ -231,12 +231,14 @@
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-023"
   },
   "24": {
-   "status": "siap_video",
+   "status": "selesai",
    "voice_mode": "tts",
    "title": "TITIP RUMAH LIBURAN",
    "arc": "Titip Rumah Liburan",
    "part": 3,
-   "updated": "2026-12-31 18:16:28"
+   "updated": "2026-12-31 18:31:46",
+   "video": "Tetangga_Ep024_TITIP_RUMAH_LIBURAN.mp4",
+   "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-024"
   }
  }
 }
