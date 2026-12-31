@@ -1,0 +1,418 @@
+{
+ "ep": 24,
+ "title": "TITIP RUMAH LIBURAN",
+ "topic": "",
+ "shots": [
+  {
+   "key": "jawab_cliff",
+   "text": "Dompet gue terpaksa jebol tiga ratus ribu demi menebus paket misterius Pak Agus.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "kurir",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "hitung_uang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TALANGAN PAKET COD",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Paket COD tiga ratus ribu!",
+     "at": 5.0
+    },
+    {
+     "who": "dimas",
+     "text": "Nih mas, ampun dah...",
+     "at": 9.0
+    }
+   ],
+   "badge": "Titip Rumah Liburan · Part 3"
+  },
+  {
+   "key": "buka_paket",
+   "text": "Pas dibuka di teras, isinya panggangan sate berkarat pesanan malam tahun baru.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "siang",
+    "weather": "cerah",
+    "carport": "kosong",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 1.0
+    },
+    {
+     "type": "zoom",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ALAT BAKAR SATE",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Kok kamu yang bayarin sih?!",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "chat_santai",
+   "text": "Ponsel gue berdenting santai, Pak Agus nyuruh gue nyiapin bumbunya sekalian.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "Cicilan Tgl 5"
+   },
+   "focus": "sofa",
+   "motion": "static",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "main_hp",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TETANGGA TANPA BEBAN",
+   "hp": {
+    "dari": "Pak Agus",
+    "mode": "chat",
+    "pesan": "Bud bumbunya siapin ya",
+    "balas": "Pak Agus waras?",
+    "pesan2": ""
+   },
+   "bubbles": []
+  },
+  {
+   "key": "freeze_budi",
+   "text": "Kepala gue mendidih menatap dompet tipis padahal cicilan mobil sudah menanti.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "Cicilan Tgl 5"
+   },
+   "focus": "orang",
+   "motion": "push",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 5.0,
+     "text": "Budi, 32 tahun, sponsor liburan tetangga"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KORBAN TANGGAL TUA",
+   "bubbles": []
+  },
+  {
+   "key": "kompak_istri",
+   "text": "Rani menyenggol lengan gue sambil melirik segepok kunci rumah sebelah.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "Cicilan Tgl 5"
+   },
+   "focus": "meja_makan",
+   "motion": "pan",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "whoosh"
+   ],
+   "events": [
+    {
+     "type": "boing",
+     "at": 1.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "mikir",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "KODE KERAS RANI",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Jangan mau diinjak terus, Mas!",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "key": "papan_utang_sh",
+   "text": "Kami berdua sepakat, kelakuan tetangga ajaib ini sudah kelewat batas toleransi.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "Cicilan Tgl 5"
+   },
+   "focus": "orang",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "marah",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "marah",
+    "where": null
+   },
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "BATAS KESABARAN",
+   "papan_utang": true,
+   "bubbles": []
+  },
+  {
+   "key": "ide_licik",
+   "text": "Senyum licik gue mengembang, sebuah skenario penyambutan megah sudah tertata rapi.",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "siang",
+    "board": "Cicilan Tgl 5"
+   },
+   "focus": "orang",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "ide",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "ketawa",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "RENCANA PENYAMBUTAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Kita sambut pake pesta spesial...",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Sanggupkah Pak Agus menghadapi pesta kejutan kami besok malam?",
+   "scene": "dalam_rumah",
+   "params": {
+    "time": "malam",
+    "board": "Cicilan Tgl 5"
+   },
+   "focus": "jendela",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "petir"
+   ],
+   "events": [
+    {
+     "type": "zoom",
+     "at": 1.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "menatap",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PESTA MALAM TAHUN BARU",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Nalangi paket COD tiga ratus ribu cuma buat panggangan sate dia?! Saatnya pembalasan! #tetanggakokgitusih #komedi #relate #animasiindonesia",
+  "instagram": "Udah numpang koper, nitip beo, sekarang nyuruh nalangi paket COD panggangan sate. Kesabaran Budi dan Rani resmi habis! Kira-kira Budi mau bikin pesta kejutan apa nih besok? Tulis tebakan kamu di komentar! #tetanggakokgitusih #dramaibuibu #komedi",
+  "youtube_title": "Dipalak COD Paket Tetangga Pas Tanggal Tua! #shorts",
+  "youtube_description": "Niat cuti santai malah jadi sponsor liburan Pak Agus. Budi dan Rani akhirnya kompak menyusun skenario pembalasan tahun baru! #tetanggakokgitusih #animasicomedy #shorts"
+ },
+ "thumbnail": {
+  "shot": "freeze_budi",
+  "title": "DIPALAK COD|PAKET TETANGGA|SAATNYA LAWAN",
+  "hl": 3,
+  "sub": "Part 3"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Titip Rumah Liburan",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Pesta apa yang disiapkan Budi?",
+  "part": 3,
+  "total": 4
+ },
+ "note": "Budi tekor talangi paket COD panggangan sate Pak Agus dan mulai merancang serang",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 4 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Koper Jumbo",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Freezer Kulkas",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Paket COD",
+   "status": "baru"
+  }
+ ]
+}

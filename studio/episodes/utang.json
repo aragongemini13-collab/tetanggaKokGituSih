@@ -94,6 +94,11 @@
    "barang": "Freezer Kulkas",
    "status": "dipinjam",
    "sejak": 23
+  },
+  {
+   "barang": "Paket COD",
+   "status": "dipinjam",
+   "sejak": 24
   }
  ]
 }
