@@ -1,0 +1,413 @@
+{
+ "ep": 25,
+ "title": "PESTA PENYAMBUTAN PAK AGUS",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Malam tahun baru, Pak Agus sekeluarga akhirnya pulang menenteng koper gue dengan wajah berseri-seri.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [
+    {
+     "type": "lampu",
+     "at": 0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "keluarga_agus",
+    "count": 2,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "AKHIRNYA PULANG JUGA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Halo komplek, kami kembali!",
+     "at": 6.0
+    }
+   ],
+   "badge": "Titip Rumah Liburan · Part 4"
+  },
+  {
+   "key": "kaget_aroma",
+   "text": "Tapi langkahnya mendadak membeku saat mencium aroma gurih bakaran sate memenuhi seisi gang.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 3.0
+    },
+    {
+     "type": "zoom",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "AROMA SATE MISTERIUS",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Loh, bau sate siapa ini?",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "pesta_warga",
+   "text": "Gue dan Rani sengaja mengundang Pak RT menggelar pesta menyambut kepulangan sang juragan dermawan.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pan",
+   "label": "",
+   "mood": "hangat",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_rt",
+    "count": 1,
+    "action": "tepuk_tangan",
+    "where": null
+   },
+   "dimas": {
+    "action": "selebrasi",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "JURAGAN DERMAWAN",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Monggo dicicipi sate Pak Agus!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "melongo_total",
+   "text": "Pak Agus melongo melihat panggangan baru dan sekoper dagingnya ludes dinikmati warga komplek.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 2.0
+    },
+    {
+     "type": "keringat",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "melongo",
+    "where": null
+   },
+   "dimas": {
+    "action": "ngakak",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "DAGING SENDIRI LUDES",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Itu kan... daging beku saya?!",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "pujian_rt",
+   "text": "Pak RT langsung menjabat tangan Pak Agus sambil memuji kemuliaan hatinya berbagi rezeki tahun baru.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "orbit",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tawa"
+   ],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 8.0,
+     "text": "Agus, 48 tahun, dermawan tanpa sengaja"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_rt",
+    "count": 1,
+    "action": "salaman",
+    "where": null
+   },
+   "dimas": {
+    "action": "senang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TERLANJUR BASAH",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Luar biasa tetangga panutan komplek!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "tagihan_cod",
+   "text": "Senyum Pak Agus mendadak kaku pas gue sodorkan nota paket COD tiga ratus ribu rupiah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "uang",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "panik",
+    "where": null
+   },
+   "dimas": {
+    "action": "hitung_uang",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "BAYAR DULU PAK",
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Total tebusan panggangan ya, Pak.",
+     "at": 8.0
+    },
+    {
+     "who": "orang",
+     "text": "E-eh... iya Bud, nanti...",
+     "at": 12.0
+    }
+   ]
+  },
+  {
+   "key": "penutup_beres",
+   "text": "Koper gue selamat kembali, perut warga kenyang, dan Pak Agus langsung lemas tak berdaya menyambut tahun baru.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   },
+   "dimas": {
+    "action": "syukur",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SKAKMAT TAHUN BARU",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "dimas",
+     "text": "Namanya juga tetangga, Pak!",
+     "at": 12.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Bakar sate daging Pak Agus bareng warga komplek! Puas banget balas dendamnya! #tetanggakokgitusih #komedi #tahunbaru #relate",
+  "instagram": "Niatnya nitip rumah sama nyusahin, eh pulangnya malah jadi donatur sate komplek tanpa sengaja. Kira-kira Pak Agus kapok gak ya? Tulis di komentar!",
+  "youtube_title": "Balas Dendam Titip Rumah Liburan Pak Agus! #shorts",
+  "youtube_description": "Pesta penyambutan tahun baru paling meriah sekomplek pakai daging beku Pak Agus sendiri. Tonton sampai habis trik cerdik Budi! #tetanggakokgitusih #animasi #komedi"
+ },
+ "thumbnail": {
+  "shot": "melongo_total",
+  "title": "PESTA SATE|DAGING|PAK AGUS",
+  "hl": 3,
+  "sub": "Part 4 (tamat)"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Titip Rumah Liburan",
+  "lawan": "Pak Agus",
+  "selesai": true,
+  "cliff": "",
+  "part": 4,
+  "total": 4
+ },
+ "note": "Budi menyambut Pak Agus pulang liburan dengan pesta sate bersama Pak RT memakai ",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "TAMAT!",
+  "cta": "ARC BERIKUTNYA? KOMEN!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Koper Jumbo",
+   "status": "kembali"
+  },
+  {
+   "barang": "Freezer Kulkas",
+   "status": "kembali"
+  },
+  {
+   "barang": "Paket COD",
+   "status": "kembali"
+  }
+ ]
+}

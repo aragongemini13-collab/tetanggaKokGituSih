@@ -239,6 +239,14 @@
    "updated": "2026-12-31 18:31:46",
    "video": "Tetangga_Ep024_TITIP_RUMAH_LIBURAN.mp4",
    "release": "https://github.com/aragongemini13-collab/tetanggaKokGituSih/releases/tag/part-024"
+  },
+  "25": {
+   "status": "siap_video",
+   "voice_mode": "tts",
+   "title": "PESTA PENYAMBUTAN PAK AGUS",
+   "arc": "Titip Rumah Liburan",
+   "part": 4,
+   "updated": "2027-01-01 18:40:58"
   }
  }
 }

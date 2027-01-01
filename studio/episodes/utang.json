@@ -87,18 +87,21 @@
   },
   {
    "barang": "Koper Jumbo",
-   "status": "dipinjam",
-   "sejak": 22
+   "status": "kembali",
+   "sejak": 22,
+   "ep": 25
   },
   {
    "barang": "Freezer Kulkas",
-   "status": "dipinjam",
-   "sejak": 23
+   "status": "kembali",
+   "sejak": 23,
+   "ep": 25
   },
   {
    "barang": "Paket COD",
-   "status": "dipinjam",
-   "sejak": 24
+   "status": "kembali",
+   "sejak": 24,
+   "ep": 25
   }
  ]
 }
