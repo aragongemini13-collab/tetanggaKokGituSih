@@ -1,0 +1,381 @@
+{
+ "ep": 26,
+ "title": "PASIR SEBELAH PAGAR",
+ "topic": "",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Sabtu pagi gue mau manasin mobil, tapi pagar rumah gue udah ketimbun gunungan pasir setinggi dada.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "kaget",
+     "at": 8.0
+    },
+    {
+     "type": "zoom",
+     "at": 13.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "kaget",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "GUNUNG PASIR MENDADAK",
+   "bubbles": [],
+   "badge": "Pasir Renovasi · Part 1"
+  },
+  {
+   "key": "muncul_pelaku",
+   "text": "Belum sempat gue teriak, Pak Agus udah nongol sambil nyeruput kopi santai dari terasnya.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "pan",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [
+    "krik"
+   ],
+   "events": [
+    {
+     "type": "krik",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "kenalan": {
+    "nama": "PAK AGUS",
+    "peran": "tetangga muka tembok"
+   },
+   "dimas": {
+    "action": "melongo",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "MUKA TANPA DOSA",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Kaget ya Bud? Pasir baru tuh.",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "alasan_klasik",
+   "text": "Katanya supir truk salah tumpah, tapi pas disuruh mindahin, jawabannya malah bikin darah gue naik.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "kesal",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "kesal",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "SALAHIN SUPIR TRUK",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Numpang dua hari doang Bud!",
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "key": "gaslight_andal",
+   "text": "Gue cuma bisa nyengir kecut pas dia mulai keluarin jurus andalan warga komplek.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "pagar",
+   "motion": "push",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "tepuk"
+   ],
+   "events": [
+    {
+     "type": "tepuk",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   },
+   "dimas": {
+    "action": "garuk_kepala",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "LOGIKA PAK AGUS",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Namanya tetangga harus saling bantu!",
+     "at": 6.0
+    },
+    {
+     "who": "dimas",
+     "text": "Iya Pak, santai aja...",
+     "at": 11.0
+    }
+   ]
+  },
+  {
+   "key": "tatapan_istri",
+   "text": "Rani keluar dari pintu rumah, natap gue dengan tatapan penuh vonis pasrah.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "teras",
+   "motion": "static",
+   "label": "",
+   "mood": "canggung",
+   "sfx": [],
+   "events": [
+    {
+     "type": "freeze",
+     "at": 8.0,
+     "text": "Budi, 32 tahun, gak enakan sejak lahir"
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "rani",
+    "count": 1,
+    "action": "kesal",
+    "where": null
+   },
+   "dimas": {
+    "action": "diam",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "ISTRI MULAI MENATAP",
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Tuh kan, ngalah terus!",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "nambah_utang",
+   "text": "Bukan cuma numpang pasir, sekarang dia malah mau pinjam sekop besi punya gue.",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "carport",
+   "motion": "pull",
+   "label": "",
+   "mood": "lucu",
+   "sfx": [
+    "boing"
+   ],
+   "events": [
+    {
+     "type": "melongo",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "pak_agus",
+    "count": 1,
+    "action": "bicara",
+    "where": null
+   },
+   "dimas": {
+    "action": "tepok_jidat",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "PINJAM SEKOP SEKALIAN",
+   "papan_utang": true,
+   "bubbles": [
+    {
+     "who": "orang",
+     "text": "Sekop kamu nganggur kan?",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "cliffhanger",
+   "text": "Padahal dua jam lagi gue harus jemput mertua di stasiun, gimana mobil gue bisa lewat?",
+   "scene": "rumah_budi",
+   "params": {
+    "time": "pagi",
+    "weather": "cerah",
+    "carport": "mobil",
+    "mobil": "putih",
+    "sopir": "kosong"
+   },
+   "focus": "mobil",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "ding"
+   ],
+   "events": [
+    {
+     "type": "keringat",
+     "at": 8.0
+    },
+    {
+     "type": "zoom",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "dimas": {
+    "action": "panik",
+    "where": null,
+    "baju": "santai",
+    "muatan": "kardus"
+   },
+   "headline": "TERJEBAK DI RUMAH",
+   "bubbles": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Numpang pasir satu truk depan pager katanya cuma bentar... #tetanggakokgitusih #pakagus #dramaistri #komedi",
+  "instagram": "Sabtu santai langsung buyar gara-gara kiriman pasir misterius Pak Agus. Ada yang tetangganya hobi numpang gini juga? Tulis di komentar!",
+  "youtube_title": "Pagar Rumah Ditimbun Pasir Tetangga! #shorts",
+  "youtube_description": "Niatnya mau jemput mertua, malah pagar rumah ketimbun pasir renovasi Pak Agus satu truk. Simak kelanjutannya! #tetanggakokgitusih #animasikomedi #shorts"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "PAGAR GUE|KETIMBUN|PASIR!",
+  "hl": 3,
+  "sub": "Part 1"
+ },
+ "sources": [],
+ "facts": [],
+ "omitted": [],
+ "konflik": {
+  "judul": "Pasir Renovasi",
+  "lawan": "Pak Agus",
+  "selesai": false,
+  "cliff": "Gimana mobil Budi bisa keluar?",
+  "part": 1,
+  "total": 4
+ },
+ "note": "Pak Agus numpang tumpuk pasir renovasi nutupin pagar Budi",
+ "brand": {
+  "name": "TETANGGA KOK GITU SIH?!",
+  "handle": "@dimasnarik",
+  "hero": "BUDI",
+  "cta": "Punya tetangga kayak gini? Ceritain di komentar!"
+ },
+ "outro": {
+  "main": "PART 2 BESOK:",
+  "cta": "TEBAK DI KOMENTAR!"
+ },
+ "utang": [
+  {
+   "barang": "Tangga",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Gergaji",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Blender",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Password WiFi",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Mobil",
+   "status": "dipinjam"
+  },
+  {
+   "barang": "Sekop Besi",
+   "status": "baru"
+  }
+ ]
+}

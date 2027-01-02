@@ -102,6 +102,11 @@
    "status": "kembali",
    "sejak": 24,
    "ep": 25
+  },
+  {
+   "barang": "Sekop Besi",
+   "status": "dipinjam",
+   "sejak": 26
   }
  ]
 }
